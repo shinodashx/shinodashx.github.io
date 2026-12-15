@@ -1597,6 +1597,22 @@ const catalog =
       "llm": false
     },
     {
+      "id": "cad-135",
+      "category": "reconstruction",
+      "title": "ABRA-CAD: Geometry-Guided Reconstruction of CAD Solids and Construction Programs",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "summary": "从 B-Rep 的面提取拉伸轮廓和孔等候选特征，通过布尔搜索和轻量策略网络确定操作顺序，生成可编辑的 CadQuery 程序。方法也支持网格、点云和三视图输入。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2611.37420"
+      },
+      "image": "images/cad-135.webp",
+      "figure": "https://arxiv.org/pdf/2611.37420#page=1",
+      "topic": "从 B-Rep、网格、点云与工程图恢复建模历史",
+      "llm": false
+    },
+    {
       "id": "cad-070",
       "category": "reconstruction",
       "title": "CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference",
@@ -3708,6 +3724,24 @@ const catalog =
       },
       "image": "images/neural-136.webp",
       "llm": false
+    },
+    {
+      "id": "cad-136",
+      "category": "benchmarks",
+      "title": "Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "summary": "为 29,925 个零件生成六个视角的工程图和渲染图，构建 BlueCAD-30K 数据集。通过跨视角检索和同一零件判别，评测视觉编码器与视觉语言模型能否把图纸匹配到正确的 CAD 零件。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2611.02433",
+        "Code": "https://github.com/alexvalgui/blueprint2cad",
+        "Dataset": "https://huggingface.co/datasets/alex-novineer/blueprint2cad"
+      },
+      "image": "images/cad-136.webp",
+      "figure": "https://arxiv.org/pdf/2611.02433#page=1",
+      "topic": "工程图与 CAD 渲染图匹配评测",
+      "llm": true
     },
     {
       "id": "cad-121",
