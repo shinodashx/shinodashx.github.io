@@ -60,20 +60,28 @@ function card(paper) {
   meta.append(time, node('span', '', paper.venue));
   const topic = node('a','topic-link',categories[paper.category]);
   topic.href = '#' + paper.category;
-  article.append(button, topic, meta, links);
+  const reason = node('div', 'reason');
+  reason.hidden = true;
+  article.append(button, topic, meta, links, reason);
   return article;
 }
-for (const year of [...new Set(papers.map(p => byDate(p).slice(0,4)))].sort().reverse()) {
+for (const year of [...new Set(papers.flatMap(p => [byDate(p).slice(0,4), String(p.year)]))].sort().reverse()) {
   $('#year').add(new Option(year, year));
 }
 function venueNames(p) {
   return p.venue.split(' · ').map(s => s.replace(/ 20[0-9]{2}.*/, ''));
 }
 const venues = new Set(papers.flatMap(venueNames));
-for (const name of [...venues].sort()) $('#venue').add(new Option(name, name));
+for (const name of [...venues].sort()) {
+  $('#venue').add(new Option(name === 'arXiv' ? 'Has arXiv paper' : name, name));
+}
+function filterYear(p, venue) {
+  return venue && venue !== 'arXiv' ? String(p.year) : byDate(p).slice(0, 4);
+}
 function matchesVenue(p, venue) {
   if (!venue) return true;
   if (venue === 'graphics') return /SIGGRAPH|TOG/.test(p.venue);
+  if (venue === 'arXiv') return p.links.Paper.includes('arxiv.org/');
   return venueNames(p).includes(venue);
 }
 const latest = node('section');
@@ -103,13 +111,91 @@ for (const [key, name] of Object.entries(categories)) {
   $('nav').append(nav);
   groups.set(key, {section, grid, nav, count, name});
 }
-const normalize = str => str.toLowerCase().replace(/[\s\-–—_:×]/g, '');
+const normalize = str => str.normalize('NFKC').toLowerCase().replace(/[\s\p{Pd}−_:×·]/gu, '');
+const names = new Set();
 const items = papers.map(p => {
-  const search = normalize([p.title, byDate(p), p.venue, p.topic, p.summary, categories[p.category], ...Object.values(p.links)].join(' '));
+  const title = normalize(p.title);
+  const name = normalize(p.title.split(':')[0]);
+  if (name.length >= 5 && name !== title) names.add(name);
+  const search = [
+    p.title, byDate(p), p.venue, p.topic, p.summary, categories[p.category],
+    p.llm && 'LLM', ...Object.values(p.links)
+  ].filter(Boolean).map(normalize).join(' ');
   const el = card(p);
   el.dataset.topic = p.category;
-  return {p, el, search};
+  el.dataset.id = p.id;
+  return {p, el, search, title, name, reason: el.querySelector('.reason'), topic: el.querySelector('.topic-link')};
 });
+const searchInput = $('input[type=search]');
+const outside = $('#outside');
+const outsideGrid = $('#outside .grid');
+
+function matchesQuery(item, term, words) {
+  // Searching a known short title should not match the prefix of a longer one.
+  if (names.has(term)) return item.name === term || item.title === term;
+  return !term || item.search.includes(term) || words.every(w => item.search.includes(w));
+}
+function filterReasons(p, f) {
+  const reasons = [];
+  if (f.llm && !p.llm) reasons.push('No LLM tag');
+  if (f.code && !p.links.Code) reasons.push('No code link listed');
+  if (f.year && filterYear(p, f.venue) !== f.year) {
+    reasons.push((f.useVenueYear ? 'Venue year ' : 'Release year ') + filterYear(p, f.venue));
+  }
+  if (!matchesVenue(p, f.venue)) reasons.push(f.venue === 'arXiv' ? 'No arXiv link' : 'Venue: ' + p.venue);
+  return reasons;
+}
+function clearFilters() {
+  for (const key of ['llm', 'code']) $('#' + key).checked = false;
+  for (const key of ['year', 'venue']) $('#' + key).value = '';
+  filter();
+}
+$('#clear-filters').onclick = clearFilters;
+function updateResults(f, total, blocked, term) {
+  const filters = [
+    ['venue', f.venue && $('#venue').selectedOptions[0].textContent],
+    ['year', f.year && (f.useVenueYear ? 'Venue ' : 'Release ') + f.year],
+    ['llm', f.llm && 'LLM × CAD'], ['code', f.code && 'Has code link']
+  ].filter(([, label]) => label);
+  const all = total + blocked;
+  const hasSearch = Boolean(term);
+  const showTools = filters.length > 0 && all > 0;
+  $('#search-info').hidden = !showTools;
+  const resultCount = total + (total === 1 ? ' paper' : ' papers');
+  $('#match-count').textContent = !blocked ? resultCount
+    : total ? total + ' of ' + all + ' matches shown' : 'Active filters';
+  $('#active-filters').replaceChildren(...filters.map(([key,label]) => {
+    const btn = node('button', 'filter-chip', label + ' ×');
+    btn.setAttribute('aria-label', 'Remove ' + label);
+    btn.onclick = () => {
+      const control = $('#' + key);
+      if (control.type === 'checkbox') control.checked = false;
+      else control.value = '';
+      filter();
+    };
+    return btn;
+  }));
+  $('#clear-filters').textContent = hasSearch ? 'Clear filters, keep search' : 'Clear filters';
+  outside.hidden = !blocked;
+  outside.classList.toggle('single', blocked === 1);
+  outside.open = blocked > 0 && !total;
+  $('#outside summary').textContent = blocked + (blocked === 1 ? ' match outside your filters' : ' matches outside your filters');
+  $('#empty').hidden = all > 0;
+  if (!all) {
+    $('#empty h2').textContent = hasSearch ? 'No matches in the catalog' : 'No papers match these filters';
+    $('#empty p').textContent = hasSearch
+      ? 'All ' + papers.length + ' papers were searched. Try a shorter title or an arXiv ID.'
+      : 'Try another combination of year, venue and availability.';
+    $('#empty button').textContent = hasSearch ? 'Clear search' : 'Clear filters';
+    $('#empty button').onclick = hasSearch ? () => {
+      searchInput.value = '';
+      filter();
+      searchInput.focus();
+    } : clearFilters;
+  }
+  $('output').textContent = blocked ? all + (all === 1 ? ' match' : ' matches') : total + (total === 1 ? ' paper' : ' papers');
+  $('[type=reset]').hidden = !(filters.length || f.query);
+}
 
 let current, isGrouped;
 function layout(group) {
@@ -121,10 +207,6 @@ function layout(group) {
   home.classList.toggle('active', !group);
   if (!group) home.setAttribute('aria-current', 'page');
   else home.removeAttribute('aria-current');
-  for (const {p, el} of items) {
-    el.querySelector('.topic-link').hidden = group;
-    (group ? groups.get(p.category).grid : timeline).append(el);
-  }
 }
 
 function highlight() {
@@ -153,21 +235,45 @@ function highlight() {
   current = next;
 }
 function filter(resetPosition = true) {
-  const venue = $('#venue').value;
-  const query = $('input[type=search]').value.trim();
-  const words = query.split(/\s+/).map(normalize);
+  const venue = $('#venue').value, query = searchInput.value.trim();
   const year = $('#year').value, llm = $('#llm').checked, code = $('#code').checked;
+  const useVenueYear = Boolean(venue && venue !== 'arXiv');
+  const f = {venue, query, year, llm, code, useVenueYear};
+  const yearType = useVenueYear ? 'venue' : 'release';
+  $('#year').options[0].textContent = 'All ' + yearType + ' years';
+  $('#year').setAttribute('aria-label', useVenueYear ? 'Venue year' : 'First release year');
+  $('#year').title = useVenueYear ? 'Year listed by the selected venue' : 'First arXiv submission or publication year';
+  const term = normalize(query);
+  const words = query.split(/\s+/).map(normalize).filter(Boolean);
   const counts = new Map();
-  let total = 0;
-  for (const {p, el, search} of items) {
-    const show = (!year || year === byDate(p).slice(0,4)) && (!llm || p.llm) && matchesVenue(p, venue) &&
-      (!code || p.links.Code) && words.every(word => search.includes(word));
-    el.hidden = !show;
-    if (show) {
+  let total = 0, blocked = 0;
+  // Each paper has one DOM card. Keep both result sets in the same date order.
+  const previous = new Map();
+  for (const item of items) {
+    const {p, el, topic, reason} = item;
+    const match = matchesQuery(item, term, words);
+    const reasons = match ? filterReasons(p, f) : [];
+    const excluded = reasons.length > 0;
+    const showOutside = excluded && !!term;
+    const show = match && !excluded;
+    el.hidden = !(show || showOutside);
+    reason.hidden = !showOutside;
+    topic.hidden = isGrouped || showOutside;
+    if (showOutside) {
+      reason.textContent = reasons.join(' · ');
+      blocked++;
+    } else if (show) {
       total++;
       counts.set(p.category, (counts.get(p.category) || 0) + 1);
     }
+    const grid = showOutside ? outsideGrid : isGrouped ? groups.get(p.category).grid : timeline;
+    const last = previous.get(grid);
+    const next = last ? last.nextElementSibling : grid.firstElementChild;
+    if (next !== el) grid.insertBefore(el, next);
+    previous.set(grid, el);
   }
+  updateResults(f, total, blocked, term);
+  $('#latest h2').textContent = term ? 'Search results' : 'Latest papers';
   latest.hidden = isGrouped || !total;
   jump.length = 1;
   jump.options[0].value = 'latest';
@@ -180,9 +286,6 @@ function filter(resetPosition = true) {
     if (n) jump.add(new Option(g.name + ' (' + n + ')', key));
   }
   jump.value = isGrouped ? 'topics' : 'latest';
-  $('output').textContent = total + (total === 1 ? ' paper' : ' papers');
-  $('[type=reset]').hidden = !(venue || year || llm || code || words.some(Boolean));
-  $('#empty').hidden = !!total;
   jump.disabled = !total;
   if (resetPosition) {
     const url = new URL(location.href);
@@ -201,9 +304,9 @@ function route(scroll) {
   const key = location.hash.slice(1);
   layout(key === 'topics' || groups.has(key));
   filter(false);
-  if (!scroll || key === 'top') return;
+  if (!scroll || !key || key === 'top') return;
   const target = groups.get(key)?.section;
-  const first = $('main section:not([hidden])') || $('#empty');
+  const first = !$('#search-info').hidden ? $('#search-info') : $('main section:not([hidden])') || $('#empty');
   (target && !target.hidden ? target : first).scrollIntoView({behavior:'instant'});
   if (target && !target.hidden) jump.value = key;
   highlight();
@@ -212,10 +315,11 @@ jump.onchange = () => {
   if (location.hash === '#' + jump.value) route(true);
   else location.hash = jump.value;
 };
-form.oninput = () => filter();
+form.oninput = e => { if (!e.isComposing) filter(); };
+searchInput.oncompositionend = () => filter();
 form.onsubmit = event => event.preventDefault();
 form.onreset = () => requestAnimationFrame(() => filter());
-$('#empty button').onclick = () => form.reset();
+
 function loadFilters() {
   const params = new URLSearchParams(location.search);
   $('input[type=search]').value = params.get('q') || '';

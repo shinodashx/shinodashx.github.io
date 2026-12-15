@@ -6,9 +6,9 @@
   <title>Awesome Neural CAD &amp; LLMs</title>
   <meta name="description" content="A visual collection of research papers on neural CAD, language models, B-Rep surfaces, CAD assembly, reconstruction and editing.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script defer src="catalog.js?v=2"></script>
-  <script defer src="app.js?v=2"></script>
+  <script defer src="app.js?v=3"></script>
 </head>
 <body>
   <header id="top">
@@ -23,21 +23,36 @@
     <aside>
       <form role="search" autocomplete="off">
         <div class="total"><output aria-live="polite"></output><button type="reset" hidden>Reset</button></div>
-        <input type="search" aria-label="Search papers" placeholder="Search papers…">
-        <select id="year" aria-label="Year of first arXiv submission or publication"><option value="">All years</option></select>
+        <input type="search" aria-label="Search papers" placeholder="Search all papers…">
+        <select id="year" aria-label="First release year"><option value="">All release years</option></select>
         <select id="venue" aria-label="Venue">
           <option value="">All venues</option>
-          <option value="graphics">SIGGRAPH + Asia + TOG</option>
+          <option value="graphics">SIGGRAPH / Asia / TOG</option>
         </select>
         <label><input type="checkbox" id="llm"> LLM × CAD</label>
-        <label><input type="checkbox" id="code"> With code</label>
+        <label><input type="checkbox" id="code"> Has code link</label>
       </form>
       <nav aria-label="Research topics"></nav>
       <select id="jump" aria-label="Paper view"><option value="">Latest papers</option></select>
     </aside>
     <main>
       <noscript>Enable JavaScript to browse the collection.</noscript>
-      <p id="empty" hidden>No matching papers. <button type="button">Clear filters</button></p>
+      <div id="search-info" hidden>
+        <div class="results-bar">
+          <strong id="match-count" role="status"></strong>
+          <div id="active-filters"></div>
+          <button id="clear-filters" type="button">Clear filters</button>
+        </div>
+        <details id="outside" hidden>
+          <summary></summary>
+          <div class="grid"></div>
+        </details>
+      </div>
+      <div id="empty" hidden>
+        <h2></h2>
+        <p></p>
+        <button type="button"></button>
+      </div>
     </main>
   </div>
   <footer>
