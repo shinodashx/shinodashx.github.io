@@ -87,3 +87,21 @@ dialog::backdrop { background: #101722a3 }
   * { transition: none !important }
   article:hover { transform: none }
 }
+
+.section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin: 0 0 20px; gap: 12px }
+.section-head h2 { margin: 0 }
+.section-head a { white-space: nowrap; font-size: 14px }
+.meta { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 10px; flex-wrap: wrap }
+.meta time { font-variant-numeric: tabular-nums; color: #465363 }
+.topic-link { font-size: 13px; padding: 0 15px 9px; align-self: start; color: #526f8c }
+#latest { margin-top: 40px }
+.order-note { font-size: 13px; color: #636b74; margin: -8px 0 4px 24px; line-height: 1.45 }
+@media(max-width:800px) {
+  #latest { margin-top: 26px }
+  .order-note { margin: -9px 0 15px 16px }
+}
+
+@media (max-width: 800px) {
+  #venue { grid-column: 1/-1 }
+  form { gap: 10px }
+}

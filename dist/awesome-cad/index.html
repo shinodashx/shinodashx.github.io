@@ -6,9 +6,9 @@
   <title>Awesome Neural CAD &amp; LLMs</title>
   <meta name="description" content="A visual collection of research papers on neural CAD, language models, B-Rep surfaces, CAD assembly, reconstruction and editing.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="catalog.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="catalog.js?v=2"></script>
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
   <header id="top">
@@ -24,12 +24,16 @@
       <form role="search" autocomplete="off">
         <div class="total"><output aria-live="polite"></output><button type="reset" hidden>Reset</button></div>
         <input type="search" aria-label="Search papers" placeholder="Search papers…">
-        <select id="year" aria-label="Publication year"><option value="">All years</option></select>
-        <label><input type="checkbox" id="llm"> LLM × CAD list</label>
+        <select id="year" aria-label="Year of first arXiv submission or publication"><option value="">All years</option></select>
+        <select id="venue" aria-label="Venue">
+          <option value="">All venues</option>
+          <option value="graphics">SIGGRAPH + Asia + TOG</option>
+        </select>
+        <label><input type="checkbox" id="llm"> LLM × CAD</label>
         <label><input type="checkbox" id="code"> With code</label>
       </form>
       <nav aria-label="Research topics"></nav>
-      <select id="jump" aria-label="Jump to section"><option value="">Browse by topic</option></select>
+      <select id="jump" aria-label="Paper view"><option value="">Latest papers</option></select>
     </aside>
     <main>
       <noscript>Enable JavaScript to browse the collection.</noscript>

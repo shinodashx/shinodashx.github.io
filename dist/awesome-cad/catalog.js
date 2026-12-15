@@ -30,7 +30,8 @@ const catalog =
         "Code": "https://github.com/dafei-qin/ParaCAD"
       },
       "image": "images/neural-1.webp",
-      "llm": false
+      "llm": false,
+      "date": "2026-07-19"
     },
     {
       "id": "neural-2",
@@ -44,7 +45,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2605.19411"
       },
       "image": "images/neural-2.webp",
-      "llm": false
+      "llm": false,
+      "date": "2026-05-19"
     },
     {
       "id": "cad-015",
@@ -61,7 +63,8 @@ const catalog =
       "image": "images/cad-015.webp",
       "figure": "https://arxiv.org/pdf/2512.16413#page=5",
       "topic": "B-Rep 几何问答",
-      "llm": true
+      "llm": true,
+      "date": "2025-12-18"
     },
     {
       "id": "cad-016",
@@ -77,7 +80,8 @@ const catalog =
       "image": "images/cad-016.webp",
       "figure": "https://arxiv.org/pdf/2602.22284#page=5",
       "topic": "B-Rep 逆向编程",
-      "llm": true
+      "llm": true,
+      "date": "2026-02-25"
     },
     {
       "id": "cad-017",
@@ -94,7 +98,8 @@ const catalog =
       "image": "images/cad-017.webp",
       "figure": "https://arxiv.org/pdf/2603.04337#page=5",
       "topic": "边面选择",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-04"
     },
     {
       "id": "cad-018",
@@ -111,7 +116,8 @@ const catalog =
       "image": "images/cad-018.webp",
       "figure": "https://arxiv.org/pdf/2606.29301#page=5",
       "topic": "连续尺寸预测",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-28"
     },
     {
       "id": "cad-019",
@@ -128,7 +134,8 @@ const catalog =
       "image": "images/cad-019.webp",
       "figure": "https://arxiv.org/pdf/2603.11831#page=3",
       "topic": "文本定位边面",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-12"
     },
     {
       "id": "cad-020",
@@ -145,7 +152,8 @@ const catalog =
       "image": "images/cad-020.webp",
       "figure": "https://arxiv.org/pdf/2601.12641#page=4",
       "topic": "STEP 直接生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-01-19"
     },
     {
       "id": "cad-021",
@@ -163,7 +171,8 @@ const catalog =
       "image": "images/cad-021.webp",
       "figure": "https://arxiv.org/pdf/2508.10201#page=1",
       "topic": "B-Rep 编辑",
-      "llm": true
+      "llm": true,
+      "date": "2025-08-13"
     },
     {
       "id": "cad-022",
@@ -180,7 +189,8 @@ const catalog =
       "image": "images/cad-022.webp",
       "figure": "https://arxiv.org/pdf/2511.06194#page=3",
       "topic": "NURBS 曲面生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-11-09"
     },
     {
       "id": "cad-023",
@@ -196,7 +206,8 @@ const catalog =
       "image": "images/cad-023.webp",
       "figure": "https://arxiv.org/pdf/2603.05607#page=6",
       "topic": "参数曲面重建",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-05"
     },
     {
       "id": "cad-024",
@@ -213,13 +224,14 @@ const catalog =
       "image": "images/cad-024.webp",
       "figure": "https://arxiv.org/pdf/2608.28669#page=4",
       "topic": "多模态转 STEP",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-24"
     },
     {
       "id": "neural-10",
       "category": "brep",
       "title": "BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch",
-      "venue": "SIGGRAPH Asia 2025",
+      "venue": "SIGGRAPH Asia 2025 · TOG",
       "year": 2025,
       "summary": "用 Voronoi 半面片编码局部几何与邻接关系，让自回归模型逐步构造 B-Rep。",
       "status": "有公开代码链接",
@@ -228,7 +240,8 @@ const catalog =
         "Code": "https://github.com/BunnySoCrazy/BrepGPT"
       },
       "image": "images/neural-10.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-11-27"
     },
     {
       "id": "neural-11",
@@ -243,7 +256,8 @@ const catalog =
         "Code": "https://github.com/AutodeskAILab/AutoBrep"
       },
       "image": "images/neural-11.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-12-02"
     },
     {
       "id": "neural-14",
@@ -257,7 +271,8 @@ const catalog =
         "Paper": "https://doi.org/10.1145/3721238.3730661"
       },
       "image": "images/neural-14.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-07-27"
     },
     {
       "id": "neural-15",
@@ -272,13 +287,14 @@ const catalog =
         "Project": "https://brepdiff.github.io/"
       },
       "image": "images/neural-15.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-07-27"
     },
     {
       "id": "neural-16",
       "category": "brep",
       "title": "HoLa: B-Rep Generation using a Holistic Latent Representation",
-      "venue": "SIGGRAPH 2025",
+      "venue": "SIGGRAPH 2025 · TOG",
       "year": 2025,
       "summary": "把整个实体的边界表示压缩为统一的潜变量，再从该表示生成几何与拓扑。",
       "status": "未收录代码链接",
@@ -287,7 +303,8 @@ const catalog =
         "Project": "https://vcc.tech/research/2025/HolaBRep"
       },
       "image": "images/neural-16.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-04-19"
     },
     {
       "id": "neural-17",
@@ -302,7 +319,8 @@ const catalog =
         "Code": "https://github.com/qixuema/CLR-Wire"
       },
       "image": "images/neural-17.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-04-27"
     },
     {
       "id": "neural-18",
@@ -318,7 +336,8 @@ const catalog =
         "Project": "https://jinli99.github.io/DTGBrepGen/"
       },
       "image": "images/neural-18.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-03-17"
     },
     {
       "id": "cad-025",
@@ -335,13 +354,14 @@ const catalog =
       "image": "images/cad-025.webp",
       "figure": "https://arxiv.org/pdf/2411.15279#page=4",
       "topic": "实体几何补全",
-      "llm": true
+      "llm": true,
+      "date": "2024-11-22"
     },
     {
       "id": "neural-30",
       "category": "brep",
       "title": "BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry",
-      "venue": "SIGGRAPH 2024",
+      "venue": "SIGGRAPH 2024 · TOG",
       "year": 2024,
       "summary": "用层级树表示面、边和顶点，逐层扩散生成几何，并通过合并重复节点恢复共享拓扑。",
       "status": "有公开代码链接",
@@ -350,7 +370,8 @@ const catalog =
         "Code": "https://github.com/samxuxiang/BrepGen"
       },
       "image": "images/neural-30.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-01-28"
     },
     {
       "id": "neural-33",
@@ -364,7 +385,8 @@ const catalog =
         "Paper": "https://openreview.net/forum?id=ZR2CDgADRo"
       },
       "image": "images/neural-33.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-05"
     },
     {
       "id": "neural-34",
@@ -379,13 +401,14 @@ const catalog =
         "Code": "https://github.com/zhangshuming0668/Brep2Seq"
       },
       "image": "images/neural-34.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-01-19"
     },
     {
       "id": "neural-67",
       "category": "brep",
       "title": "Split-and-Fit: Learning B-Reps via Structure-Aware Voronoi Partitioning",
-      "venue": "SIGGRAPH 2024",
+      "venue": "SIGGRAPH 2024 · TOG",
       "year": 2024,
       "summary": "通过结构感知的 Voronoi 划分定位边界特征，再分别拟合顶点、边和面以恢复 B-Rep。",
       "status": "有公开代码链接",
@@ -394,7 +417,8 @@ const catalog =
         "Code": "https://github.com/yilinliu77/NVDNet"
       },
       "image": "images/neural-67.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-06-07"
     },
     {
       "id": "neural-80",
@@ -410,7 +434,8 @@ const catalog =
         "Project": "https://haopan.github.io/complexgen.html"
       },
       "image": "images/neural-80.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-05-29"
     },
     {
       "id": "cad-026",
@@ -426,7 +451,8 @@ const catalog =
       "image": "images/cad-026.webp",
       "figure": "https://arxiv.org/pdf/2611.11470#page=4",
       "topic": "操作图生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-11-08"
     },
     {
       "id": "cad-027",
@@ -443,7 +469,8 @@ const catalog =
       "image": "images/cad-027.webp",
       "figure": "https://arxiv.org/pdf/2610.39306#page=5",
       "topic": "几何状态预测",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-29"
     },
     {
       "id": "cad-028",
@@ -460,7 +487,8 @@ const catalog =
       "image": "images/cad-028.webp",
       "figure": "https://arxiv.org/pdf/2611.03449#page=5",
       "topic": "设计意图建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-11-02"
     },
     {
       "id": "cad-029",
@@ -477,7 +505,8 @@ const catalog =
       "image": "images/cad-029.webp",
       "figure": "https://arxiv.org/pdf/2607.11339#page=4",
       "topic": "构造树分解",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-13"
     },
     {
       "id": "cad-030",
@@ -493,7 +522,8 @@ const catalog =
       "image": "images/cad-030.webp",
       "figure": "https://arxiv.org/pdf/2606.30429#page=5",
       "topic": "参数化程序生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-29"
     },
     {
       "id": "cad-031",
@@ -510,7 +540,8 @@ const catalog =
       "image": "images/cad-031.webp",
       "figure": "https://arxiv.org/pdf/2604.10075#page=4",
       "topic": "几何图推理",
-      "llm": true
+      "llm": true,
+      "date": "2026-04-11"
     },
     {
       "id": "cad-032",
@@ -527,7 +558,8 @@ const catalog =
       "image": "images/cad-032.webp",
       "figure": "https://proceedings.iclr.cc/paper_files/paper/2026/file/364b1fd43002260dd1a9502d51d5375e-Paper-Conference.pdf#page=4",
       "topic": "分层指令生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-04"
     },
     {
       "id": "cad-033",
@@ -544,7 +576,8 @@ const catalog =
       "image": "images/cad-033.webp",
       "figure": "https://arxiv.org/pdf/2509.21150#page=4",
       "topic": "图元编码",
-      "llm": true
+      "llm": true,
+      "date": "2025-09-25"
     },
     {
       "id": "cad-034",
@@ -560,7 +593,8 @@ const catalog =
       "image": "images/cad-034.webp",
       "figure": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/guan26g/guan26g.pdf#page=4",
       "topic": "几何监督",
-      "llm": true
+      "llm": true,
+      "date": "2026-07"
     },
     {
       "id": "cad-035",
@@ -577,7 +611,8 @@ const catalog =
       "image": "images/cad-035.webp",
       "figure": "https://arxiv.org/pdf/2507.09792#page=2",
       "topic": "建模序列生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-07-13"
     },
     {
       "id": "cad-043",
@@ -593,7 +628,8 @@ const catalog =
       "image": "images/cad-043.webp",
       "figure": "https://arxiv.org/pdf/2603.12712#page=4",
       "topic": "建模示例检索",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-13"
     },
     {
       "id": "cad-044",
@@ -609,7 +645,8 @@ const catalog =
       "image": "images/cad-044.webp",
       "figure": "https://arxiv.org/pdf/2608.09706#page=3",
       "topic": "候选程序筛选",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-10"
     },
     {
       "id": "cad-045",
@@ -626,7 +663,8 @@ const catalog =
       "image": "images/cad-045.webp",
       "figure": "https://arxiv.org/pdf/2608.24760#page=4",
       "topic": "空间约束补全",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-25"
     },
     {
       "id": "cad-046",
@@ -642,7 +680,8 @@ const catalog =
       "image": "images/cad-046.webp",
       "figure": "https://arxiv.org/pdf/2606.21378#page=4",
       "topic": "设计变体生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-19"
     },
     {
       "id": "cad-047",
@@ -658,7 +697,8 @@ const catalog =
       "image": "images/cad-047.webp",
       "figure": "https://arxiv.org/pdf/2611.33617#page=2",
       "topic": "转子参数化设计",
-      "llm": true
+      "llm": true,
+      "date": "2026-11-25"
     },
     {
       "id": "cad-036",
@@ -675,7 +715,8 @@ const catalog =
       "image": "images/cad-036.webp",
       "figure": "https://arxiv.org/pdf/2505.19713#page=4",
       "topic": "CadQuery 生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-26"
     },
     {
       "id": "cad-037",
@@ -692,7 +733,8 @@ const catalog =
       "image": "images/cad-037.webp",
       "figure": "https://arxiv.org/pdf/2505.06507#page=5",
       "topic": "CadQuery 生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-10"
     },
     {
       "id": "cad-038",
@@ -708,7 +750,8 @@ const catalog =
       "image": "images/cad-038.webp",
       "figure": "https://arxiv.org/pdf/2505.04481#page=3",
       "topic": "结构化指令生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-07"
     },
     {
       "id": "cad-039",
@@ -725,7 +768,8 @@ const catalog =
       "image": "images/cad-039.webp",
       "figure": "https://arxiv.org/pdf/2501.19054#page=4",
       "topic": "视觉偏好学习",
-      "llm": true
+      "llm": true,
+      "date": "2025-01-31"
     },
     {
       "id": "cad-040",
@@ -742,7 +786,8 @@ const catalog =
       "image": "images/cad-040.webp",
       "figure": "https://arxiv.org/pdf/2411.05823#page=4",
       "topic": "局部结构补全",
-      "llm": true
+      "llm": true,
+      "date": "2024-11-05"
     },
     {
       "id": "cad-042",
@@ -759,7 +804,8 @@ const catalog =
       "image": "images/cad-042.webp",
       "figure": "https://arxiv.org/pdf/2505.19490#page=3",
       "topic": "命令置信度修正",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-26"
     },
     {
       "id": "neural-23",
@@ -774,7 +820,8 @@ const catalog =
         "Dataset": "https://github.com/BunnySoCrazy/RECAD"
       },
       "image": "images/neural-23.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-03-02"
     },
     {
       "id": "cad-041",
@@ -792,7 +839,8 @@ const catalog =
       "image": "images/cad-041.webp",
       "figure": "https://arxiv.org/pdf/2409.17106#page=4",
       "topic": "多级文本建模",
-      "llm": true
+      "llm": true,
+      "date": "2024-09-25"
     },
     {
       "id": "neural-32",
@@ -807,7 +855,8 @@ const catalog =
         "Project": "https://vcc.tech/research/2024/3DWire"
       },
       "image": "images/neural-32.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-07-17"
     },
     {
       "id": "neural-35",
@@ -821,7 +870,8 @@ const catalog =
         "Paper": "https://www.sciencedirect.com/science/article/pii/S016783962400061X"
       },
       "image": "images/neural-35.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-06"
     },
     {
       "id": "neural-38",
@@ -837,7 +887,8 @@ const catalog =
         "Project": "https://hnc-cad.github.io/"
       },
       "image": "images/neural-38.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-06-30"
     },
     {
       "id": "neural-39",
@@ -853,7 +904,8 @@ const catalog =
         "Project": "https://samxuxiang.github.io/skexgen"
       },
       "image": "images/neural-39.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-07-11"
     },
     {
       "id": "neural-43",
@@ -869,7 +921,8 @@ const catalog =
         "Project": "https://www.cs.columbia.edu/cg/deepcad/"
       },
       "image": "images/neural-43.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-05-20"
     },
     {
       "id": "neural-45",
@@ -884,7 +937,8 @@ const catalog =
         "Code": "https://github.com/yi-ming-qian/roofgan"
       },
       "image": "images/neural-45.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-12-17"
     },
     {
       "id": "neural-46",
@@ -898,7 +952,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2105.02769"
       },
       "image": "images/neural-46.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-05-06"
     },
     {
       "id": "cad-001",
@@ -914,7 +969,8 @@ const catalog =
       "image": "images/cad-001.webp",
       "figure": "https://arxiv.org/pdf/2612.16240#page=4",
       "topic": "配合实体与位姿预测",
-      "llm": true
+      "llm": true,
+      "date": "2026-12-10"
     },
     {
       "id": "cad-002",
@@ -930,7 +986,8 @@ const catalog =
       "image": "images/cad-002.webp",
       "figure": "https://aclanthology.org/2026.acl-long.834.pdf#page=3",
       "topic": "装配序列规划",
-      "llm": true
+      "llm": true,
+      "date": "2026-07"
     },
     {
       "id": "cad-003",
@@ -946,7 +1003,8 @@ const catalog =
       "image": "images/cad-003.webp",
       "figure": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zheng26q/zheng26q.pdf#page=5",
       "topic": "可验证装配生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-07"
     },
     {
       "id": "cad-004",
@@ -963,7 +1021,8 @@ const catalog =
       "image": "images/cad-004.webp",
       "figure": "https://arxiv.org/pdf/2607.05123#page=6",
       "topic": "装配接口建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-06"
     },
     {
       "id": "cad-005",
@@ -979,7 +1038,8 @@ const catalog =
       "image": "images/cad-005.webp",
       "figure": "https://arxiv.org/pdf/2606.31252#page=2",
       "topic": "配合约束求解",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-30"
     },
     {
       "id": "cad-006",
@@ -996,7 +1056,8 @@ const catalog =
       "image": "images/cad-006.webp",
       "figure": "https://arxiv.org/pdf/2604.10992#page=7",
       "topic": "关节装配生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-04-13"
     },
     {
       "id": "cad-007",
@@ -1012,7 +1073,8 @@ const catalog =
       "image": "images/cad-007.webp",
       "figure": "https://arxiv.org/pdf/2604.15184#page=2",
       "topic": "运动机构建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-04-16"
     },
     {
       "id": "cad-008",
@@ -1029,7 +1091,8 @@ const catalog =
       "image": "images/cad-008.webp",
       "figure": "https://arxiv.org/pdf/2512.11199#page=4",
       "topic": "互补零件生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-12-12"
     },
     {
       "id": "cad-009",
@@ -1045,7 +1108,8 @@ const catalog =
       "image": "images/cad-009.webp",
       "figure": "https://arxiv.org/pdf/2509.01350#page=4",
       "topic": "装配体零件检索",
-      "llm": true
+      "llm": true,
+      "date": "2025-09-01"
     },
     {
       "id": "cad-010",
@@ -1061,7 +1125,8 @@ const catalog =
       "image": "images/cad-010.webp",
       "figure": "https://arxiv.org/pdf/2609.03811#page=2",
       "topic": "零件生成与放置",
-      "llm": true
+      "llm": true,
+      "date": "2026-09-03"
     },
     {
       "id": "cad-011",
@@ -1077,7 +1142,8 @@ const catalog =
       "image": "images/cad-011.webp",
       "figure": "https://arxiv.org/pdf/2607.28050#page=5",
       "topic": "工业装配编程",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-30"
     },
     {
       "id": "cad-012",
@@ -1093,7 +1159,8 @@ const catalog =
       "image": "images/cad-012.webp",
       "figure": "https://arxiv.org/pdf/2605.17448#page=3",
       "topic": "装配体结构优化",
-      "llm": true
+      "llm": true,
+      "date": "2026-05-17"
     },
     {
       "id": "cad-013",
@@ -1110,7 +1177,8 @@ const catalog =
       "image": "images/cad-013.webp",
       "figure": "https://arxiv.org/pdf/2605.28579#page=4",
       "topic": "装配接口评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-05-27"
     },
     {
       "id": "cad-014",
@@ -1127,13 +1195,14 @@ const catalog =
       "image": "images/cad-014.webp",
       "figure": "https://arxiv.org/pdf/2608.09296#page=2",
       "topic": "装配与仿真评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-10"
     },
     {
       "id": "neural-31",
       "category": "assembly",
       "title": "Learn to Create Simple LEGO Micro Buildings",
-      "venue": "SIGGRAPH Asia 2024",
+      "venue": "SIGGRAPH Asia 2024 · TOG",
       "year": 2024,
       "summary": "学习用有限种积木搭建微型建筑，在离散的拼装空间中生成新结构。",
       "status": "有公开代码链接",
@@ -1142,7 +1211,8 @@ const catalog =
         "Code": "https://github.com/Occulte/LEGO_Buildings_Generation"
       },
       "image": "images/neural-31.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-11-19"
     },
     {
       "id": "neural-70",
@@ -1158,7 +1228,8 @@ const catalog =
         "Project": "https://manycore-research.github.io/PlankAssembly/"
       },
       "image": "images/neural-70.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-08-10"
     },
     {
       "id": "neural-123",
@@ -1174,7 +1245,8 @@ const catalog =
         "Dataset": "https://github.com/AutodeskAILab/Fusion360GalleryDataset"
       },
       "image": "images/neural-123.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-11-24"
     },
     {
       "id": "neural-106",
@@ -1190,7 +1262,8 @@ const catalog =
         "Project": "https://rkjones4.github.io/shapeAssembly.html"
       },
       "image": "images/neural-106.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-11-27"
     },
     {
       "id": "cad-048",
@@ -1206,7 +1279,8 @@ const catalog =
       "image": "images/cad-048.webp",
       "figure": "https://arxiv.org/pdf/2612.10776#page=4",
       "topic": "视频重建",
-      "llm": true
+      "llm": true,
+      "date": "2026-12-07"
     },
     {
       "id": "cad-049",
@@ -1222,7 +1296,8 @@ const catalog =
       "image": "images/cad-049.webp",
       "figure": "https://arxiv.org/pdf/2612.10754#page=7",
       "topic": "多视图重建",
-      "llm": true
+      "llm": true,
+      "date": "2026-12-07"
     },
     {
       "id": "cad-050",
@@ -1238,7 +1313,8 @@ const catalog =
       "image": "images/cad-050.webp",
       "figure": "https://arxiv.org/pdf/2612.02631#page=3",
       "topic": "图像转参数程序",
-      "llm": true
+      "llm": true,
+      "date": "2026-12-01"
     },
     {
       "id": "cad-051",
@@ -1254,7 +1330,8 @@ const catalog =
       "image": "images/cad-051.webp",
       "figure": "https://arxiv.org/pdf/2610.04262#page=4",
       "topic": "单视图几何推理",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-03"
     },
     {
       "id": "cad-052",
@@ -1270,7 +1347,8 @@ const catalog =
       "image": "images/cad-052.webp",
       "figure": "https://arxiv.org/pdf/2609.22688#page=3",
       "topic": "特征依赖恢复",
-      "llm": true
+      "llm": true,
+      "date": "2026-09-19"
     },
     {
       "id": "cad-053",
@@ -1286,7 +1364,8 @@ const catalog =
       "image": "images/cad-053.webp",
       "figure": "https://arxiv.org/pdf/2609.34494#page=3",
       "topic": "图像约束推理",
-      "llm": true
+      "llm": true,
+      "date": "2026-09-28"
     },
     {
       "id": "cad-054",
@@ -1302,7 +1381,8 @@ const catalog =
       "image": "images/cad-054.webp",
       "figure": "https://arxiv.org/pdf/2608.24020#page=5",
       "topic": "正投影程序修复",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-25"
     },
     {
       "id": "cad-055",
@@ -1318,7 +1398,8 @@ const catalog =
       "image": "images/cad-055.webp",
       "figure": "https://arxiv.org/pdf/2607.27558#page=3",
       "topic": "尺寸标注定位",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-30"
     },
     {
       "id": "cad-056",
@@ -1335,7 +1416,8 @@ const catalog =
       "image": "images/cad-056.webp",
       "figure": "https://arxiv.org/pdf/2607.08891#page=4",
       "topic": "三视图重建",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-09"
     },
     {
       "id": "cad-057",
@@ -1352,7 +1434,8 @@ const catalog =
       "image": "images/cad-057.webp",
       "figure": "https://arxiv.org/pdf/2610.15681#page=5",
       "topic": "手绘草图建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-11"
     },
     {
       "id": "cad-058",
@@ -1368,7 +1451,8 @@ const catalog =
       "image": "images/cad-058.webp",
       "figure": "https://arxiv.org/pdf/2603.27448#page=29",
       "topic": "图像转建模程序",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-28"
     },
     {
       "id": "cad-059",
@@ -1384,7 +1468,8 @@ const catalog =
       "image": "images/cad-059.webp",
       "figure": "https://arxiv.org/pdf/2512.23333#page=4",
       "topic": "工程图转代码",
-      "llm": true
+      "llm": true,
+      "date": "2025-12-29"
     },
     {
       "id": "cad-060",
@@ -1400,7 +1485,8 @@ const catalog =
       "image": "images/cad-060.webp",
       "figure": "https://arxiv.org/pdf/2512.06328#page=4",
       "topic": "参数化代码生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-12-06"
     },
     {
       "id": "cad-062",
@@ -1416,7 +1502,8 @@ const catalog =
       "image": "images/cad-062.webp",
       "figure": "https://arxiv.org/pdf/2508.10118#page=3",
       "topic": "尺寸推理",
-      "llm": true
+      "llm": true,
+      "date": "2025-08-13"
     },
     {
       "id": "cad-061",
@@ -1432,7 +1519,8 @@ const catalog =
       "image": "images/cad-061.webp",
       "figure": "https://arxiv.org/pdf/2510.17157#page=4",
       "topic": "图像几何重建",
-      "llm": true
+      "llm": true,
+      "date": "2025-10-20"
     },
     {
       "id": "cad-063",
@@ -1449,7 +1537,8 @@ const catalog =
       "image": "images/cad-063.webp",
       "figure": "https://arxiv.org/pdf/2506.00568#page=4",
       "topic": "三视图推理",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-31"
     },
     {
       "id": "cad-064",
@@ -1466,7 +1555,8 @@ const catalog =
       "image": "images/cad-064.webp",
       "figure": "https://arxiv.org/pdf/2505.14646#page=2",
       "topic": "图像转代码",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-20"
     },
     {
       "id": "cad-065",
@@ -1484,7 +1574,8 @@ const catalog =
       "image": "images/cad-065.webp",
       "figure": "https://arxiv.org/pdf/2412.19663#page=3",
       "topic": "草图平面定位",
-      "llm": true
+      "llm": true,
+      "date": "2024-12-27"
     },
     {
       "id": "cad-066",
@@ -1501,7 +1592,8 @@ const catalog =
       "image": "images/cad-066.webp",
       "figure": "https://arxiv.org/pdf/2412.11892#page=2",
       "topic": "图纸转板件模型",
-      "llm": true
+      "llm": true,
+      "date": "2024-12-16"
     },
     {
       "id": "cad-067",
@@ -1519,7 +1611,8 @@ const catalog =
       "image": "images/cad-067.webp",
       "figure": "https://arxiv.org/pdf/2408.01437#page=4",
       "topic": "结构与尺寸恢复",
-      "llm": true
+      "llm": true,
+      "date": "2024-07-19"
     },
     {
       "id": "neural-19",
@@ -1533,7 +1626,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2504.04753"
       },
       "image": "images/neural-19.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-04-07"
     },
     {
       "id": "neural-20",
@@ -1548,7 +1642,8 @@ const catalog =
         "Project": "https://lidan233.github.io/caddreamer/"
       },
       "image": "images/neural-20.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-02-28"
     },
     {
       "id": "cad-068",
@@ -1564,7 +1659,8 @@ const catalog =
       "image": "images/cad-068.webp",
       "figure": "https://arxiv.org/pdf/2406.09913#page=4",
       "topic": "图像转建模指令",
-      "llm": true
+      "llm": true,
+      "date": "2024-06-14"
     },
     {
       "id": "cad-069",
@@ -1580,7 +1676,8 @@ const catalog =
       "image": "images/cad-069.webp",
       "figure": "https://arxiv.org/pdf/2411.06206#page=3",
       "topic": "文本生成工程图",
-      "llm": true
+      "llm": true,
+      "date": "2024-11-09"
     },
     {
       "id": "neural-58",
@@ -1594,7 +1691,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2410.03417"
       },
       "image": "images/neural-58.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-10-04"
     },
     {
       "id": "cad-135",
@@ -1610,7 +1708,8 @@ const catalog =
       "image": "images/cad-135.webp",
       "figure": "https://arxiv.org/pdf/2611.37420#page=1",
       "topic": "从 B-Rep、网格、点云与工程图恢复建模历史",
-      "llm": false
+      "llm": false,
+      "date": "2026-11-27"
     },
     {
       "id": "cad-070",
@@ -1627,7 +1726,8 @@ const catalog =
       "image": "images/cad-070.webp",
       "figure": "https://arxiv.org/pdf/2611.22563#page=5",
       "topic": "网格逆向建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-11-17"
     },
     {
       "id": "cad-071",
@@ -1644,7 +1744,8 @@ const catalog =
       "image": "images/cad-071.webp",
       "figure": "https://arxiv.org/pdf/2610.09127#page=4",
       "topic": "网格逆向建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-06"
     },
     {
       "id": "cad-072",
@@ -1660,7 +1761,8 @@ const catalog =
       "image": "images/cad-072.webp",
       "figure": "https://arxiv.org/pdf/2610.08698#page=3",
       "topic": "点云特征恢复",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-06"
     },
     {
       "id": "cad-073",
@@ -1677,7 +1779,8 @@ const catalog =
       "image": "images/cad-073.webp",
       "figure": "https://arxiv.org/pdf/2610.03799#page=6",
       "topic": "网格转程序",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-01"
     },
     {
       "id": "cad-074",
@@ -1694,7 +1797,8 @@ const catalog =
       "image": "images/cad-074.webp",
       "figure": "https://arxiv.org/pdf/2608.00799#page=4",
       "topic": "网格分步重建",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-01"
     },
     {
       "id": "cad-075",
@@ -1711,7 +1815,8 @@ const catalog =
       "image": "images/cad-075.webp",
       "figure": "https://arxiv.org/pdf/2606.07024#page=7",
       "topic": "图文条件建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-05"
     },
     {
       "id": "cad-076",
@@ -1727,7 +1832,8 @@ const catalog =
       "image": "images/cad-076.webp",
       "figure": "https://arxiv.org/pdf/2606.05058#page=4",
       "topic": "多任务建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-03"
     },
     {
       "id": "cad-077",
@@ -1744,7 +1850,8 @@ const catalog =
       "image": "images/cad-077.webp",
       "figure": "https://arxiv.org/pdf/2603.29847#page=2",
       "topic": "扫描模型修复",
-      "llm": true
+      "llm": true,
+      "date": "2026-02-18"
     },
     {
       "id": "cad-078",
@@ -1760,7 +1867,8 @@ const catalog =
       "image": "images/cad-078.webp",
       "figure": "https://arxiv.org/pdf/2602.12561#page=3",
       "topic": "无标注形状重建",
-      "llm": true
+      "llm": true,
+      "date": "2026-02-13"
     },
     {
       "id": "cad-079",
@@ -1777,7 +1885,8 @@ const catalog =
       "image": "images/cad-079.webp",
       "figure": "https://arxiv.org/pdf/2505.22914#page=5",
       "topic": "多模态重建",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-28"
     },
     {
       "id": "cad-080",
@@ -1794,7 +1903,8 @@ const catalog =
       "image": "images/cad-080.webp",
       "figure": "https://arxiv.org/pdf/2412.14042#page=5",
       "topic": "点云转程序",
-      "llm": true
+      "llm": true,
+      "date": "2024-12-18"
     },
     {
       "id": "neural-51",
@@ -1809,7 +1919,8 @@ const catalog =
         "Project": "https://parametric-completion.github.io/"
       },
       "image": "images/neural-51.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-03-11"
     },
     {
       "id": "neural-53",
@@ -1823,7 +1934,8 @@ const catalog =
         "Paper": "https://ieeexplore.ieee.org/abstract/document/10896454"
       },
       "image": "images/neural-53.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-02-19"
     },
     {
       "id": "cad-081",
@@ -1842,21 +1954,24 @@ const catalog =
       "image": "images/cad-081.webp",
       "figure": "https://arxiv.org/pdf/2411.04954#page=7",
       "topic": "多模态指令生成",
-      "llm": true
+      "llm": true,
+      "date": "2024-11-07"
     },
     {
       "id": "neural-59",
       "category": "reconstruction",
       "title": "PS-CAD: Local Geometry Guidance via Prompting and Selection for CAD Reconstruction",
-      "venue": "arXiv 2024",
-      "year": 2024,
+      "venue": "TOG 2025",
+      "year": 2025,
       "summary": "从输入几何中提取局部提示并筛选候选建模操作，改善小特征和复杂零件的重建。",
       "status": "未收录代码链接",
       "links": {
-        "Paper": "https://arxiv.org/abs/2405.15188"
+        "Paper": "https://arxiv.org/abs/2405.15188",
+        "DOI": "https://doi.org/10.1145/3733595"
       },
       "image": "images/neural-59.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-05-24"
     },
     {
       "id": "neural-61",
@@ -1870,7 +1985,8 @@ const catalog =
         "Paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_Draw_Step_by_Step_Reconstructing_CAD_Construction_Sequences_from_Point_CVPR_2024_paper.pdf"
       },
       "image": "images/neural-61.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-06-16"
     },
     {
       "id": "neural-62",
@@ -1884,7 +2000,8 @@ const catalog =
         "Paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Khan_CAD-SIGNet_CAD_Language_Inference_from_Point_Clouds_using_Layer-wise_Sketch_CVPR_2024_paper.pdf"
       },
       "image": "images/neural-62.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-06-16"
     },
     {
       "id": "neural-63",
@@ -1900,7 +2017,8 @@ const catalog =
         "Project": "https://www.obukhov.ai/point2cad.html"
       },
       "image": "images/neural-63.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-06"
     },
     {
       "id": "neural-66",
@@ -1915,7 +2033,8 @@ const catalog =
         "Code": "https://github.com/chenzhaiyu/polygnn"
       },
       "image": "images/neural-66.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-12"
     },
     {
       "id": "neural-69",
@@ -1930,7 +2049,8 @@ const catalog =
         "Code": "https://github.com/BunnySoCrazy/SECAD-Net"
       },
       "image": "images/neural-69.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-06"
     },
     {
       "id": "neural-71",
@@ -1945,7 +2065,8 @@ const catalog =
         "Code": "https://github.com/yuanqili78/SED-Net"
       },
       "image": "images/neural-71.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-07-23"
     },
     {
       "id": "neural-72",
@@ -1960,7 +2081,8 @@ const catalog =
         "Code": "https://github.com/bizerfr/BPNet"
       },
       "image": "images/neural-72.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-07-08"
     },
     {
       "id": "neural-74",
@@ -1975,7 +2097,8 @@ const catalog =
         "Code": "https://github.com/chenzhaiyu/points2poly"
       },
       "image": "images/neural-74.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-12"
     },
     {
       "id": "neural-76",
@@ -1991,7 +2114,8 @@ const catalog =
         "Project": "https://point2cyl.github.io/"
       },
       "image": "images/neural-76.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-12-17"
     },
     {
       "id": "neural-77",
@@ -2007,7 +2131,8 @@ const catalog =
         "Project": "https://kimren227.github.io/projects/ExtrudeNet/"
       },
       "image": "images/neural-77.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-09-30"
     },
     {
       "id": "neural-79",
@@ -2021,7 +2146,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2209.01161"
       },
       "image": "images/neural-79.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-09-02"
     },
     {
       "id": "neural-82",
@@ -2036,7 +2162,8 @@ const catalog =
         "Code": "https://github.com/Luo1Cheng/LC2WF"
       },
       "image": "images/neural-82.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-08-25"
     },
     {
       "id": "neural-83",
@@ -2051,7 +2178,8 @@ const catalog =
         "Code": "https://github.com/SimingYan/HPNet"
       },
       "image": "images/neural-83.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-10"
     },
     {
       "id": "neural-84",
@@ -2066,7 +2194,8 @@ const catalog =
         "Code": "https://github.com/erictuanle/CPFN"
       },
       "image": "images/neural-84.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-10"
     },
     {
       "id": "neural-86",
@@ -2081,7 +2210,8 @@ const catalog =
         "Code": "https://github.com/YujiaLiu76/PC2WF"
       },
       "image": "images/neural-86.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-03-04"
     },
     {
       "id": "neural-87",
@@ -2096,7 +2226,8 @@ const catalog =
         "Code": "https://github.com/llorz/SGA21_roofOptimization"
       },
       "image": "images/neural-87.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-09-16"
     },
     {
       "id": "neural-91",
@@ -2111,7 +2242,8 @@ const catalog =
         "Code": "https://github.com/wangxiaogang866/PIE-NET"
       },
       "image": "images/neural-91.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-07-09"
     },
     {
       "id": "neural-93",
@@ -2127,7 +2259,8 @@ const catalog =
         "Project": "https://hippogriff.github.io/parsenet/"
       },
       "image": "images/neural-93.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-03-26"
     },
     {
       "id": "neural-94",
@@ -2142,7 +2275,8 @@ const catalog =
         "Code": "https://github.com/lingxiaoli94/SPFN"
       },
       "image": "images/neural-94.webp",
-      "llm": false
+      "llm": false,
+      "date": "2018-11-22"
     },
     {
       "id": "cad-091",
@@ -2158,7 +2292,8 @@ const catalog =
       "image": "images/cad-091.webp",
       "figure": "https://arxiv.org/pdf/2502.09819#page=2",
       "topic": "草图约束求解",
-      "llm": true
+      "llm": true,
+      "date": "2025-02-13"
     },
     {
       "id": "neural-55",
@@ -2172,7 +2307,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2407.13394"
       },
       "image": "images/neural-55.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-07-18"
     },
     {
       "id": "cad-093",
@@ -2188,7 +2324,8 @@ const catalog =
       "image": "images/cad-093.webp",
       "figure": "https://arxiv.org/pdf/2409.17457#page=5",
       "topic": "草图自动约束",
-      "llm": true
+      "llm": true,
+      "date": "2024-09-26"
     },
     {
       "id": "neural-57",
@@ -2202,14 +2339,15 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2410.22857"
       },
       "image": "images/neural-57.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-10-30"
     },
     {
       "id": "neural-37",
       "category": "sketch",
       "title": "SketchGen: Generating Constrained CAD Sketches",
-      "venue": "ICCV 2023",
-      "year": 2023,
+      "venue": "NeurIPS 2021",
+      "year": 2021,
       "summary": "将草图图元和几何约束组织成序列，学习生成具有约束关系的参数化草图。",
       "status": "有公开代码链接",
       "links": {
@@ -2217,7 +2355,8 @@ const catalog =
         "Code": "https://github.com/wamiq-reyaz/sketchgen"
       },
       "image": "images/neural-37.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-12"
     },
     {
       "id": "neural-40",
@@ -2232,7 +2371,8 @@ const catalog =
         "Code": "https://github.com/yyuezhi/SketchConcept"
       },
       "image": "images/neural-40.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-10-26"
     },
     {
       "id": "neural-41",
@@ -2248,7 +2388,8 @@ const catalog =
         "Project": "https://repo-sam.inria.fr/d3/cad2sketch/"
       },
       "image": "images/neural-41.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-11-30"
     },
     {
       "id": "neural-42",
@@ -2264,7 +2405,8 @@ const catalog =
         "Project": "https://geometry.cs.ucl.ac.uk/projects/2022/free2cad/"
       },
       "image": "images/neural-42.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-07"
     },
     {
       "id": "neural-73",
@@ -2279,7 +2421,8 @@ const catalog =
         "Code": "https://github.com/PrincetonLIPS/vitruvion"
       },
       "image": "images/neural-73.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-09-29"
     },
     {
       "id": "neural-44",
@@ -2293,7 +2436,8 @@ const catalog =
         "Paper": "https://openaccess.thecvf.com/content/CVPR2021W/SketchDL/papers/Willis_Engineering_Sketch_Generation_for_Computer-Aided_Design_CVPRW_2021_paper.pdf"
       },
       "image": "images/neural-44.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-06"
     },
     {
       "id": "neural-47",
@@ -2309,7 +2453,8 @@ const catalog =
         "Project": "https://alexandre01.github.io/deepsvg/"
       },
       "image": "images/neural-47.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-07-22"
     },
     {
       "id": "neural-88",
@@ -2325,7 +2470,8 @@ const catalog =
         "Project": "https://geometry.cs.ucl.ac.uk/projects/2020/sketch2cad/"
       },
       "image": "images/neural-88.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-11-27"
     },
     {
       "id": "cad-082",
@@ -2341,7 +2487,8 @@ const catalog =
       "image": "images/cad-082.webp",
       "figure": "https://arxiv.org/pdf/2612.05143#page=4",
       "topic": "二维协同编辑",
-      "llm": true
+      "llm": true,
+      "date": "2026-12-03"
     },
     {
       "id": "cad-083",
@@ -2357,7 +2504,8 @@ const catalog =
       "image": "images/cad-083.webp",
       "figure": "https://arxiv.org/pdf/2609.29621#page=2",
       "topic": "多模态局部编辑",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-28"
     },
     {
       "id": "cad-084",
@@ -2374,7 +2522,8 @@ const catalog =
       "image": "images/cad-084.webp",
       "figure": "https://arxiv.org/pdf/2606.13368#page=3",
       "topic": "多轮交互编辑",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-11"
     },
     {
       "id": "cad-085",
@@ -2390,7 +2539,8 @@ const catalog =
       "image": "images/cad-085.webp",
       "figure": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yuan_CAD-Refiner_A_Unified_Framework_for_CAD_Generation_and_Iterative_Editing_CVPR_2026_paper.pdf#page=3",
       "topic": "拓扑引导编辑",
-      "llm": true
+      "llm": true,
+      "date": "2026-06"
     },
     {
       "id": "cad-086",
@@ -2406,7 +2556,8 @@ const catalog =
       "image": "images/cad-086.webp",
       "figure": "https://arxiv.org/pdf/2604.19773#page=2",
       "topic": "渐进式建模",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-27"
     },
     {
       "id": "cad-087",
@@ -2422,7 +2573,8 @@ const catalog =
       "image": "images/cad-087.webp",
       "figure": "https://arxiv.org/pdf/2512.11480#page=4",
       "topic": "参数反求",
-      "llm": true
+      "llm": true,
+      "date": "2025-12-12"
     },
     {
       "id": "cad-088",
@@ -2439,7 +2591,8 @@ const catalog =
       "image": "images/cad-088.webp",
       "figure": "https://arxiv.org/pdf/2506.10337#page=1",
       "topic": "局部特征修改",
-      "llm": true
+      "llm": true,
+      "date": "2025-06-12"
     },
     {
       "id": "cad-090",
@@ -2455,7 +2608,8 @@ const catalog =
       "image": "images/cad-090.webp",
       "figure": "https://arxiv.org/pdf/2505.08686#page=2",
       "topic": "DXF 草图生成",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-13"
     },
     {
       "id": "cad-092",
@@ -2472,13 +2626,14 @@ const catalog =
       "image": "images/cad-092.webp",
       "figure": "https://arxiv.org/pdf/2502.03997#page=5",
       "topic": "指令定位与补全",
-      "llm": true
+      "llm": true,
+      "date": "2025-02-06"
     },
     {
       "id": "neural-110",
       "category": "editing",
       "title": "DeFillet: Detection and Removal of Fillet Regions in Polygonal CAD Models",
-      "venue": "SIGGRAPH 2025",
+      "venue": "SIGGRAPH 2025 · TOG",
       "year": 2025,
       "summary": "识别 CAD 模型上的圆角区域，移除过渡面并恢复相邻面的交线，便于进一步修改设计。",
       "status": "有公开代码链接",
@@ -2488,23 +2643,26 @@ const catalog =
         "Project": "https://xiaowuga.github.io/pub/DeFillet.html"
       },
       "image": "images/neural-110.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-07-27"
     },
     {
       "id": "cad-094",
       "category": "agents",
       "title": "Multi-Agent CAD Code Generation",
-      "venue": "SIGGRAPH Asia 2026",
+      "venue": "SIGGRAPH 2026",
       "year": 2026,
       "summary": "CAD-Factory 把需求分解、代码生成、执行渲染和编辑分配给不同智能体，根据运行错误与视觉差异修改 CAD 程序。",
       "status": "未找到公开实现",
       "links": {
-        "Paper": "https://cad-factory.github.io/"
+        "Paper": "https://doi.org/10.1145/3799902.3811067",
+        "Project": "https://cad-factory.github.io/"
       },
       "image": "images/cad-094.webp",
       "figure": "https://cad-factory.github.io/pdf/main.pdf#page=4",
       "topic": "多智能体编程",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-19"
     },
     {
       "id": "cad-095",
@@ -2521,7 +2679,8 @@ const catalog =
       "image": "images/cad-095.webp",
       "figure": "https://arxiv.org/pdf/2611.00076#page=3",
       "topic": "OpenSCAD 生成",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-16"
     },
     {
       "id": "cad-096",
@@ -2538,7 +2697,8 @@ const catalog =
       "image": "images/cad-096.webp",
       "figure": "https://arxiv.org/pdf/2610.21755#page=3",
       "topic": "建模策略学习",
-      "llm": true
+      "llm": true,
+      "date": "2026-10-15"
     },
     {
       "id": "cad-097",
@@ -2555,7 +2715,8 @@ const catalog =
       "image": "images/cad-097.webp",
       "figure": "https://arxiv.org/pdf/2608.00891#page=3",
       "topic": "跨软件编辑",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-01"
     },
     {
       "id": "cad-098",
@@ -2571,7 +2732,8 @@ const catalog =
       "image": "images/cad-098.webp",
       "figure": "https://arxiv.org/pdf/2607.05750#page=2",
       "topic": "专家操作复用",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-07"
     },
     {
       "id": "cad-099",
@@ -2587,7 +2749,8 @@ const catalog =
       "image": "images/cad-099.webp",
       "figure": "https://arxiv.org/pdf/2604.07960#page=3",
       "topic": "CAD 工具调用",
-      "llm": true
+      "llm": true,
+      "date": "2026-04-09"
     },
     {
       "id": "cad-100",
@@ -2604,7 +2767,8 @@ const catalog =
       "image": "images/cad-100.webp",
       "figure": "https://arxiv.org/pdf/2602.03045#page=3",
       "topic": "需求澄清",
-      "llm": true
+      "llm": true,
+      "date": "2026-02-03"
     },
     {
       "id": "cad-101",
@@ -2621,7 +2785,8 @@ const catalog =
       "image": "images/cad-101.webp",
       "figure": "https://arxiv.org/pdf/2508.01031#page=3",
       "topic": "概念设计",
-      "llm": true
+      "llm": true,
+      "date": "2025-08-01"
     },
     {
       "id": "cad-102",
@@ -2637,7 +2802,8 @@ const catalog =
       "image": "images/cad-102.webp",
       "figure": "https://arxiv.org/pdf/2503.04417#page=3",
       "topic": "协同质检",
-      "llm": true
+      "llm": true,
+      "date": "2025-03-06"
     },
     {
       "id": "cad-103",
@@ -2654,7 +2820,8 @@ const catalog =
       "image": "images/cad-103.webp",
       "figure": "https://arxiv.org/pdf/2412.13810#page=4",
       "topic": "FreeCAD 操作",
-      "llm": true
+      "llm": true,
+      "date": "2024-12-18"
     },
     {
       "id": "neural-98",
@@ -2669,21 +2836,26 @@ const catalog =
         "Project": "https://sanbingyouyong.github.io/shapecraft/"
       },
       "image": "images/neural-98.webp",
-      "llm": false
+      "llm": true,
+      "date": "2025-10-20"
     },
     {
       "id": "neural-101",
       "category": "agents",
-      "title": "ShapeLib: Designing a library of procedural 3D shape abstractions with Large Language Models",
-      "venue": "arXiv 2025",
-      "year": 2025,
+      "title": "ShapeLib: Designing a library of programmatic 3D shape abstractions with Large Language Models",
+      "venue": "TOG 2026",
+      "year": 2026,
       "summary": "从文字要求和示例形状出发，让大语言模型提出并测试可复用的三维造型函数，构建过程式建模库。",
-      "status": "未收录代码链接",
+      "status": "源码公开",
       "links": {
-        "Paper": "https://arxiv.org/abs/2502.08884"
+        "Paper": "https://arxiv.org/abs/2502.08884",
+        "Code": "https://github.com/rkjones4/ShapeLib",
+        "DOI": "https://doi.org/10.1145/3840293"
       },
       "image": "images/neural-101.webp",
-      "llm": false
+      "llm": true,
+      "date": "2025-02-13",
+      "topic": "ShapeLib 过程式程序库"
     },
     {
       "id": "cad-104",
@@ -2700,7 +2872,8 @@ const catalog =
       "image": "images/cad-104.webp",
       "figure": "https://arxiv.org/pdf/2406.00144#page=2",
       "topic": "CAD 宏生成",
-      "llm": true
+      "llm": true,
+      "date": "2024-05-31"
     },
     {
       "id": "cad-105",
@@ -2716,7 +2889,8 @@ const catalog =
       "image": "images/cad-105.webp",
       "figure": "https://arxiv.org/pdf/2401.05476#page=3",
       "topic": "Rhino 对话建模",
-      "llm": true
+      "llm": true,
+      "date": "2024-01-10"
     },
     {
       "id": "cad-106",
@@ -2732,7 +2906,8 @@ const catalog =
       "image": "images/cad-106.webp",
       "figure": "https://arxiv.org/pdf/2609.22325#page=4",
       "topic": "规格核验",
-      "llm": true
+      "llm": true,
+      "date": "2026-09-16"
     },
     {
       "id": "cad-107",
@@ -2748,7 +2923,8 @@ const catalog =
       "image": "images/cad-107.webp",
       "figure": "https://arxiv.org/pdf/2609.07434#page=4",
       "topic": "约束定位与修复",
-      "llm": true
+      "llm": true,
+      "date": "2026-09-07"
     },
     {
       "id": "cad-108",
@@ -2764,7 +2940,8 @@ const catalog =
       "image": "images/cad-108.webp",
       "figure": "https://arxiv.org/pdf/2608.05714#page=3",
       "topic": "执行反馈学习",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-06"
     },
     {
       "id": "cad-109",
@@ -2780,7 +2957,8 @@ const catalog =
       "image": "images/cad-109.webp",
       "figure": "https://arxiv.org/pdf/2608.03062#page=3",
       "topic": "局部程序修复",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-04"
     },
     {
       "id": "cad-110",
@@ -2796,7 +2974,8 @@ const catalog =
       "image": "images/cad-110.webp",
       "figure": "https://arxiv.org/pdf/2605.19717#page=4",
       "topic": "有限元反馈优化",
-      "llm": true
+      "llm": true,
+      "date": "2026-05-19"
     },
     {
       "id": "cad-111",
@@ -2813,7 +2992,8 @@ const catalog =
       "image": "images/cad-111.webp",
       "figure": "https://arxiv.org/pdf/2603.26512#page=1",
       "topic": "实体测量与验证",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-27"
     },
     {
       "id": "cad-112",
@@ -2830,7 +3010,8 @@ const catalog =
       "image": "images/cad-112.webp",
       "figure": "https://arxiv.org/pdf/2505.17702#page=4",
       "topic": "视觉自纠错",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-23"
     },
     {
       "id": "cad-089",
@@ -2847,7 +3028,8 @@ const catalog =
       "image": "images/cad-089.webp",
       "figure": "https://arxiv.org/pdf/2505.22304#page=3",
       "topic": "程序审查与修复",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-28"
     },
     {
       "id": "cad-113",
@@ -2864,7 +3046,8 @@ const catalog =
       "image": "images/cad-113.webp",
       "figure": "https://arxiv.org/pdf/2508.04002#page=4",
       "topic": "编译器评分",
-      "llm": true
+      "llm": true,
+      "date": "2025-08-06"
     },
     {
       "id": "cad-114",
@@ -2881,7 +3064,8 @@ const catalog =
       "image": "images/cad-114.webp",
       "figure": "https://arxiv.org/pdf/2410.05340#page=2",
       "topic": "渲染核验",
-      "llm": true
+      "llm": true,
+      "date": "2024-10-07"
     },
     {
       "id": "neural-96",
@@ -2896,7 +3080,8 @@ const catalog =
         "Project": "https://aditya-vora.github.io/HiT/"
       },
       "image": "images/neural-96.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-10-31"
     },
     {
       "id": "neural-97",
@@ -2912,7 +3097,8 @@ const catalog =
         "Project": "https://primitiveanything.github.io/"
       },
       "image": "images/neural-97.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-05-07"
     },
     {
       "id": "neural-99",
@@ -2928,7 +3114,8 @@ const catalog =
         "Project": "https://super-dec.github.io/"
       },
       "image": "images/neural-99.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-04-01"
     },
     {
       "id": "neural-100",
@@ -2943,7 +3130,8 @@ const catalog =
         "Code": "https://github.com/johannwyh/Light-SQ"
       },
       "image": "images/neural-100.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-09-29"
     },
     {
       "id": "neural-64",
@@ -2957,7 +3145,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2404.00875"
       },
       "image": "images/neural-64.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-04-01"
     },
     {
       "id": "neural-65",
@@ -2972,14 +3161,15 @@ const catalog =
         "Code": "https://github.com/kimren227/DiffConvex"
       },
       "image": "images/neural-65.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-07-22"
     },
     {
       "id": "neural-68",
       "category": "abstraction",
       "title": "D2CSG: Unsupervised Learning of Compact CSG Trees with Dual Complements and Dropouts",
-      "venue": "NeurIPS 2024",
-      "year": 2024,
+      "venue": "NeurIPS 2023",
+      "year": 2023,
       "summary": "从形状监督中学习紧凑的构造实体几何树，用布尔运算组合基本几何体。",
       "status": "有公开代码链接",
       "links": {
@@ -2987,7 +3177,8 @@ const catalog =
         "Code": "https://github.com/FENGGENYU/D2CSG"
       },
       "image": "images/neural-68.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-12"
     },
     {
       "id": "neural-103",
@@ -3003,7 +3194,8 @@ const catalog =
         "Project": "https://mingrui-zhao.github.io/SweepNet/"
       },
       "image": "images/neural-103.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-07-08"
     },
     {
       "id": "neural-36",
@@ -3019,7 +3211,8 @@ const catalog =
         "Project": "https://ktertikas.github.io/part_nerf"
       },
       "image": "images/neural-36.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-03-16"
     },
     {
       "id": "neural-102",
@@ -3035,7 +3228,8 @@ const catalog =
         "Project": "https://bardofcodes.github.io/coref/"
       },
       "image": "images/neural-102.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-09-26"
     },
     {
       "id": "neural-78",
@@ -3050,7 +3244,8 @@ const catalog =
         "Project": "https://progrip-project.github.io/"
       },
       "image": "images/neural-78.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-11"
     },
     {
       "id": "neural-81",
@@ -3066,7 +3261,8 @@ const catalog =
         "Project": "https://fenggenyu.github.io/capri.html"
       },
       "image": "images/neural-81.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-04-12"
     },
     {
       "id": "neural-85",
@@ -3082,7 +3278,8 @@ const catalog =
         "Project": "https://kimren227.github.io/projects/CSGStump/"
       },
       "image": "images/neural-85.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-08-25"
     },
     {
       "id": "neural-104",
@@ -3098,7 +3295,8 @@ const catalog =
         "Project": "https://rkjones4.github.io/shapeMOD.html"
       },
       "image": "images/neural-104.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-07-19"
     },
     {
       "id": "neural-89",
@@ -3114,7 +3312,8 @@ const catalog =
         "Project": "https://cvxnet.github.io/"
       },
       "image": "images/neural-89.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-06"
     },
     {
       "id": "neural-90",
@@ -3130,7 +3329,8 @@ const catalog =
         "Project": "https://bsp-net.github.io/"
       },
       "image": "images/neural-90.webp",
-      "llm": false
+      "llm": false,
+      "date": "2019-11-16"
     },
     {
       "id": "neural-92",
@@ -3146,7 +3346,8 @@ const catalog =
         "Project": "https://kacperkan.github.io/ucsgnet/"
       },
       "image": "images/neural-92.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-06-16"
     },
     {
       "id": "neural-105",
@@ -3161,7 +3362,8 @@ const catalog =
         "Code": "https://github.com/paschalidoud/hierarchical_primitives"
       },
       "image": "images/neural-105.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-06"
     },
     {
       "id": "neural-48",
@@ -3176,7 +3378,8 @@ const catalog =
         "Code": "https://github.com/gaolinorange/SDMNET_stamp"
       },
       "image": "images/neural-48.webp",
-      "llm": false
+      "llm": false,
+      "date": "2019-11-08"
     },
     {
       "id": "neural-49",
@@ -3192,7 +3395,8 @@ const catalog =
         "Project": "https://cs.stanford.edu/~kaichun/structurenet/"
       },
       "image": "images/neural-49.webp",
-      "llm": false
+      "llm": false,
+      "date": "2019-08-01"
     },
     {
       "id": "neural-107",
@@ -3208,7 +3412,8 @@ const catalog =
         "Project": "https://superquadrics.com/learnable-superquadrics.html"
       },
       "image": "images/neural-107.webp",
-      "llm": false
+      "llm": false,
+      "date": "2019-04-22"
     },
     {
       "id": "neural-50",
@@ -3224,7 +3429,8 @@ const catalog =
         "Project": "https://imagine.enpc.fr/~groueixt/atlasnet/"
       },
       "image": "images/neural-50.webp",
-      "llm": false
+      "llm": false,
+      "date": "2018-02-15"
     },
     {
       "id": "neural-95",
@@ -3239,7 +3445,8 @@ const catalog =
         "Code": "https://github.com/Hippogriff/CSGNet"
       },
       "image": "images/neural-95.webp",
-      "llm": false
+      "llm": false,
+      "date": "2017-12-22"
     },
     {
       "id": "neural-108",
@@ -3254,7 +3461,8 @@ const catalog =
         "Code": "https://github.com/chengjieniu/Im2Struct"
       },
       "image": "images/neural-108.webp",
-      "llm": false
+      "llm": false,
+      "date": "2018-06"
     },
     {
       "id": "neural-109",
@@ -3270,21 +3478,25 @@ const catalog =
         "Project": "https://shubhtuls.github.io/volumetricPrimitives/"
       },
       "image": "images/neural-109.webp",
-      "llm": false
+      "llm": false,
+      "date": "2017-07"
     },
     {
       "id": "neural-111",
       "category": "analysis",
       "title": "QueryCAD: Grounded Question Answering for CAD Models",
-      "venue": "arXiv 2025",
+      "venue": "ICRA 2025",
       "year": 2025,
-      "summary": "将自然语言问题定位到 CAD 模型中的相关实例，再查询其几何属性，回答尺寸或空间关系问题。",
-      "status": "未收录代码链接",
+      "summary": "大语言模型将问题写成可执行查询，SegCAD 根据部件描述定位模型中的相关实例，再读取几何属性来回答尺寸与空间关系问题。",
+      "status": "源码公开",
       "links": {
-        "Paper": "https://arxiv.org/abs/2409.08704"
+        "Paper": "https://arxiv.org/abs/2409.08704",
+        "Code": "https://github.com/claudius-kienle/querycad",
+        "Project": "https://claudius-kienle.github.io/querycad/"
       },
       "image": "images/neural-111.webp",
-      "llm": false
+      "llm": true,
+      "date": "2024-09-13"
     },
     {
       "id": "cad-133",
@@ -3300,7 +3512,8 @@ const catalog =
       "image": "images/cad-133.webp",
       "figure": "https://arxiv.org/pdf/2411.02810#page=5",
       "topic": "制造特征识别",
-      "llm": true
+      "llm": true,
+      "date": "2024-11-05"
     },
     {
       "id": "cad-134",
@@ -3318,7 +3531,8 @@ const catalog =
       "image": "images/cad-134.webp",
       "figure": "https://arxiv.org/pdf/2311.16703#page=3",
       "topic": "程序语义注释",
-      "llm": true
+      "llm": true,
+      "date": "2023-11-28"
     },
     {
       "id": "neural-112",
@@ -3333,7 +3547,8 @@ const catalog =
         "Code": "https://github.com/zhangshuming0668/BrepMFR"
       },
       "image": "images/neural-112.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-06"
     },
     {
       "id": "neural-114",
@@ -3349,7 +3564,8 @@ const catalog =
         "Project": "https://symmetry-langevin.github.io/"
       },
       "image": "images/neural-114.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-09-18"
     },
     {
       "id": "neural-115",
@@ -3363,7 +3579,8 @@ const catalog =
         "Paper": "https://www.sciencedirect.com/science/article/pii/S1474034623001362"
       },
       "image": "images/neural-115.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-04"
     },
     {
       "id": "neural-75",
@@ -3377,7 +3594,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2208.10555"
       },
       "image": "images/neural-75.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-08-22"
     },
     {
       "id": "neural-116",
@@ -3392,7 +3610,8 @@ const catalog =
         "Code": "https://github.com/Liberation-happy/GAT-CADNet"
       },
       "image": "images/neural-116.webp",
-      "llm": false
+      "llm": false,
+      "date": "2022-06"
     },
     {
       "id": "neural-117",
@@ -3407,7 +3626,8 @@ const catalog =
         "Code": "https://github.com/AutodeskAILab/UV-Net"
       },
       "image": "images/neural-117.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-06-18"
     },
     {
       "id": "neural-118",
@@ -3423,7 +3643,8 @@ const catalog =
         "Dataset": "https://github.com/AutodeskAILab/Fusion360GalleryDataset"
       },
       "image": "images/neural-118.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-04-01"
     },
     {
       "id": "neural-121",
@@ -3438,7 +3659,8 @@ const catalog =
         "Code": "https://github.com/google-research/cad-estate"
       },
       "image": "images/neural-121.webp",
-      "llm": false
+      "llm": false,
+      "date": "2023-06-15"
     },
     {
       "id": "neural-122",
@@ -3454,7 +3676,8 @@ const catalog =
         "Project": "https://cangumeli.github.io/ROCA/"
       },
       "image": "images/neural-122.webp",
-      "llm": false
+      "llm": false,
+      "date": "2021-12-03"
     },
     {
       "id": "neural-124",
@@ -3469,7 +3692,8 @@ const catalog =
         "Code": "https://github.com/skanti/scenecad"
       },
       "image": "images/neural-124.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-03-27"
     },
     {
       "id": "neural-125",
@@ -3484,7 +3708,8 @@ const catalog =
         "Code": "https://github.com/alexeybokhovkin/CAD-Deform"
       },
       "image": "images/neural-125.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-07-23"
     },
     {
       "id": "neural-126",
@@ -3499,7 +3724,8 @@ const catalog =
         "Project": "https://www.niessnerlab.org/projects/avetisyan2019end2end.html"
       },
       "image": "images/neural-126.webp",
-      "llm": false
+      "llm": false,
+      "date": "2019-06-10"
     },
     {
       "id": "neural-127",
@@ -3514,7 +3740,8 @@ const catalog =
         "Project": "https://www.niessnerlab.org/projects/dahnert2019embedding.html"
       },
       "image": "images/neural-127.webp",
-      "llm": false
+      "llm": false,
+      "date": "2019-08-19"
     },
     {
       "id": "neural-128",
@@ -3530,7 +3757,8 @@ const catalog =
         "Project": "https://www.niessnerlab.org/projects/avetisyan2019scan2cad.html"
       },
       "image": "images/neural-128.webp",
-      "llm": false
+      "llm": false,
+      "date": "2018-11-27"
     },
     {
       "id": "cad-115",
@@ -3547,7 +3775,8 @@ const catalog =
       "image": "images/cad-115.webp",
       "figure": "https://arxiv.org/pdf/2606.17696#page=6",
       "topic": "多模态程序数据",
-      "llm": true
+      "llm": true,
+      "date": "2026-06-16"
     },
     {
       "id": "cad-116",
@@ -3564,7 +3793,8 @@ const catalog =
       "image": "images/cad-116.webp",
       "figure": "https://arxiv.org/pdf/2605.01925#page=5",
       "topic": "特征历史恢复",
-      "llm": true
+      "llm": true,
+      "date": "2026-05-03"
     },
     {
       "id": "cad-117",
@@ -3580,7 +3810,8 @@ const catalog =
       "image": "images/cad-117.webp",
       "figure": "https://arxiv.org/pdf/2604.24479#page=1",
       "topic": "程序合成",
-      "llm": true
+      "llm": true,
+      "date": "2026-04-27"
     },
     {
       "id": "cad-118",
@@ -3597,7 +3828,8 @@ const catalog =
       "image": "images/cad-118.webp",
       "figure": "https://arxiv.org/pdf/2603.13098#page=1",
       "topic": "工业零件标注",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-13"
     },
     {
       "id": "cad-120",
@@ -3614,7 +3846,8 @@ const catalog =
       "image": "images/cad-120.webp",
       "figure": "https://arxiv.org/pdf/2602.16317#page=1",
       "topic": "程序演化与增强",
-      "llm": true
+      "llm": true,
+      "date": "2026-02-18"
     },
     {
       "id": "neural-131",
@@ -3628,7 +3861,8 @@ const catalog =
         "Paper": "https://arxiv.org/abs/2602.19171"
       },
       "image": "images/neural-131.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-12-08"
     },
     {
       "id": "cad-119",
@@ -3644,7 +3878,8 @@ const catalog =
       "image": "images/cad-119.webp",
       "figure": "https://arxiv.org/pdf/2603.06894#page=4",
       "topic": "曲面样本增强",
-      "llm": true
+      "llm": true,
+      "date": "2026-03-06"
     },
     {
       "id": "cad-132",
@@ -3662,7 +3897,8 @@ const catalog =
       "image": "images/cad-132.webp",
       "figure": "https://arxiv.org/pdf/2505.24838#page=3",
       "topic": "建模视频问答",
-      "llm": true
+      "llm": true,
+      "date": "2025-05-30"
     },
     {
       "id": "neural-129",
@@ -3677,7 +3913,8 @@ const catalog =
         "Dataset": "https://huggingface.co/datasets/jackluoluo/ArchCAD"
       },
       "image": "images/neural-129.webp",
-      "llm": false
+      "llm": false,
+      "date": "2025-03-28"
     },
     {
       "id": "neural-137",
@@ -3693,7 +3930,8 @@ const catalog =
         "Project": "https://slice-100k.github.io/"
       },
       "image": "images/neural-137.webp",
-      "llm": false
+      "llm": false,
+      "date": "2024-07-04"
     },
     {
       "id": "neural-133",
@@ -3708,7 +3946,8 @@ const catalog =
         "Dataset": "https://github.com/AutodeskAILab/Fusion360GalleryDataset"
       },
       "image": "images/neural-133.webp",
-      "llm": false
+      "llm": false,
+      "date": "2020-10-05"
     },
     {
       "id": "neural-136",
@@ -3723,7 +3962,8 @@ const catalog =
         "Project": "https://deep-geometry.github.io/abc-dataset/"
       },
       "image": "images/neural-136.webp",
-      "llm": false
+      "llm": false,
+      "date": "2019-06"
     },
     {
       "id": "cad-136",
@@ -3741,7 +3981,8 @@ const catalog =
       "image": "images/cad-136.webp",
       "figure": "https://arxiv.org/pdf/2611.02433#page=1",
       "topic": "工程图与 CAD 渲染图匹配评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-11-02"
     },
     {
       "id": "cad-121",
@@ -3758,7 +3999,8 @@ const catalog =
       "image": "images/cad-121.webp",
       "figure": "https://arxiv.org/pdf/2612.06015#page=4",
       "topic": "工程流程评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-12-03"
     },
     {
       "id": "cad-122",
@@ -3774,7 +4016,8 @@ const catalog =
       "image": "images/cad-122.webp",
       "figure": "https://arxiv.org/pdf/2611.40526#page=3",
       "topic": "原生建模评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-11-30"
     },
     {
       "id": "cad-123",
@@ -3791,7 +4034,8 @@ const catalog =
       "image": "images/cad-123.webp",
       "figure": "https://arxiv.org/pdf/2609.16251#page=2",
       "topic": "软件操作评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-09-14"
     },
     {
       "id": "cad-124",
@@ -3807,7 +4051,8 @@ const catalog =
       "image": "images/cad-124.webp",
       "figure": "https://arxiv.org/pdf/2608.17843#page=3",
       "topic": "几何约束探测",
-      "llm": true
+      "llm": true,
+      "date": "2026-08-18"
     },
     {
       "id": "cad-125",
@@ -3823,7 +4068,8 @@ const catalog =
       "image": "images/cad-125.webp",
       "figure": "https://arxiv.org/pdf/2607.23191#page=7",
       "topic": "设计意图评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-25"
     },
     {
       "id": "cad-126",
@@ -3839,7 +4085,8 @@ const catalog =
       "image": "images/cad-126.webp",
       "figure": "https://arxiv.org/pdf/2607.05573#page=6",
       "topic": "多模型建模对比",
-      "llm": true
+      "llm": true,
+      "date": "2026-07-06"
     },
     {
       "id": "cad-127",
@@ -3856,7 +4103,8 @@ const catalog =
       "image": "images/cad-127.webp",
       "figure": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/bai26a/bai26a.pdf#page=3",
       "topic": "单步操作评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-07"
     },
     {
       "id": "cad-128",
@@ -3873,7 +4121,8 @@ const catalog =
       "image": "images/cad-128.webp",
       "figure": "https://arxiv.org/pdf/2605.07807#page=5",
       "topic": "可执行几何测试",
-      "llm": true
+      "llm": true,
+      "date": "2026-05-08"
     },
     {
       "id": "cad-129",
@@ -3890,7 +4139,8 @@ const catalog =
       "image": "images/cad-129.webp",
       "figure": "https://arxiv.org/pdf/2605.10865#page=2",
       "topic": "程序理解与编辑",
-      "llm": true
+      "llm": true,
+      "date": "2026-05-11"
     },
     {
       "id": "cad-130",
@@ -3906,7 +4156,8 @@ const catalog =
       "image": "images/cad-130.webp",
       "figure": "https://arxiv.org/pdf/2605.18430#page=2",
       "topic": "文本建模评测",
-      "llm": true
+      "llm": true,
+      "date": "2026-05-18"
     },
     {
       "id": "cad-131",
@@ -3923,7 +4174,470 @@ const catalog =
       "image": "images/cad-131.webp",
       "figure": "https://arxiv.org/pdf/2604.16170#page=5",
       "topic": "编辑能力评测",
+      "llm": true,
+      "date": "2026-04-17"
+    },
+    {
+      "id": "acm-3842561",
+      "category": "reconstruction",
+      "title": "CADRec: Reconstructing a CAD Sequence Recursively with Localized Geometric Contexts",
+      "venue": "SIGGRAPH Asia 2026 · TOG",
+      "year": 2026,
+      "date": "2026-11-09",
+      "summary": "CADRec 让多模态大模型根据局部点云决定继续拆分零件，或直接为当前区域生成 CadQuery 程序。再将局部程序映射回全局坐标系，组合成可编辑的 CAD 建模序列。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://shinodashx.github.io/CADRec/files/CADRec.pdf",
+        "Code": "https://github.com/shinodashx/CADRec",
+        "Project": "https://shinodashx.github.io/CADRec/",
+        "Checkpoint": "https://huggingface.co/shinodashx/CADRec/tree/main",
+        "DOI": "https://doi.org/10.1145/3842561"
+      },
+      "image": "images/cadrec.webp",
       "llm": true
+    },
+    {
+      "id": "acm-3862473",
+      "category": "brep",
+      "title": "BRepDSN: A Dual-stream Network Design for B-Rep Representation Learning Leveraging the Duality of Face and Boundary Vertices",
+      "venue": "TOG 2026",
+      "year": 2026,
+      "date": "2026-11-18",
+      "summary": "BRepDSN 在面邻接图和顶点邻接图之间双向传递信息，利用面与边界顶点的对比学习保留小孔和过渡面等细节，支持建模步骤分割、加工特征识别与装配配合预测。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3862473",
+        "Code": "https://github.com/shinodashx/BrepDSN",
+        "Project": "https://shinodashx.github.io/BrepDSN/"
+      },
+      "image": "images/brepdsn.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3763857",
+      "category": "abstraction",
+      "title": "LLM-Primitives: Large Language Model for 3D Reconstruction with Primitives",
+      "venue": "SIGGRAPH Asia 2025",
+      "year": 2025,
+      "date": "2025-12-14",
+      "summary": "将点云特征送入大语言模型，预测从基元中心指向表面的向量，减少直接回归基元参数的歧义，得到紧凑的三维形状分解。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3757377.3763857",
+        "Project": "https://llm-primitives.github.io/LLM-Primitives/"
+      },
+      "image": "images/prims.webp",
+      "llm": true
+    },
+    {
+      "id": "acm-3811173",
+      "category": "assembly",
+      "title": "SimArt: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM",
+      "venue": "SIGGRAPH 2026",
+      "year": 2026,
+      "date": "2026-03-24",
+      "summary": "SimArt 用稀疏三维 VQ-VAE 压缩网格表示，让多模态大模型联合预测部件划分和关节运动，将整体网格转成可仿真的关节装配体。",
+      "status": "部分源码公开（推理与处理工具）",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2603.23386",
+        "Code": "https://github.com/ByteDance-Seed/SimArt",
+        "Project": "https://simart-mllm.github.io/",
+        "DOI": "https://doi.org/10.1145/3799902.3811173"
+      },
+      "image": "images/sim.webp",
+      "llm": true
+    },
+    {
+      "id": "acm-3842332",
+      "category": "brep",
+      "title": "FlowAR-BRep: Interleaved Autoregression and Flow Matching for Single-Stage B-Rep Generation",
+      "venue": "SIGGRAPH Asia 2026",
+      "year": 2026,
+      "date": "2026-11-30",
+      "summary": "交替生成拓扑和连续几何。Transformer 预测边引用、层级分隔符和包围盒，流匹配模块据此生成几何，在同一序列内构造 B-Rep。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3829340.3842332",
+        "Project": "https://sa2026.conference-schedule.org/presentation/?id=papers_2227&sess=sess134"
+      },
+      "image": "images/flow.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3842251",
+      "category": "editing",
+      "title": "Validity-Assured Regeneration of Parametric Solid Modeling",
+      "venue": "SIGGRAPH Asia 2026",
+      "year": 2026,
+      "date": "2026-11-30",
+      "summary": "修改建模参数后，跟踪相邻建模步骤间的 B-Rep 变化，判断哪些特征可安全复用，减少重复计算并保持实体重建结果正确。",
+      "status": "部分源码公开（格式转换与实验工具）",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3829340.3842251",
+        "Code": "https://github.com/chenchenzi718/Fusion2FreeCAD",
+        "Project": "https://mechano-pesudo.github.io/VAR/"
+      },
+      "image": "images/var.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3842152",
+      "category": "assembly",
+      "title": "PART: Learning 3D Part Assembly and Retrieval with Transformers",
+      "venue": "SIGGRAPH Asia 2026",
+      "year": 2026,
+      "date": "2026-09-17",
+      "summary": "给定目标形状和零件库，Transformer 逐步选择匹配零件并估计六自由度位姿，联合完成零件检索与装配。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2609.19872",
+        "Code": "https://github.com/iambrc/PART",
+        "Project": "https://iambrc.github.io/PART-project-page/",
+        "DOI": "https://doi.org/10.1145/3829340.3842152"
+      },
+      "image": "images/part.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3842547",
+      "category": "brep",
+      "title": "Topology-First B-Rep Meshing",
+      "venue": "SIGGRAPH Asia 2026 · TOG",
+      "year": 2026,
+      "date": "2026-04-02",
+      "summary": "先依据 B-Rep 的拓扑关系确定网格连接，再处理曲线和曲面几何误差，使网格保留原始面片边界。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2604.02141",
+        "DOI": "https://doi.org/10.1145/3842547"
+      },
+      "image": "images/topology.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2604.02141#page=1"
+    },
+    {
+      "id": "acm-3811197",
+      "category": "brep",
+      "title": "Flatten the Complex: Joint B-Rep Generation via Compositional k-Cell Particles",
+      "venue": "SIGGRAPH 2026",
+      "year": 2026,
+      "date": "2026-01-25",
+      "summary": "用统一粒子表示顶点、边和面，联合生成几何与连接关系，支持图像、点云条件生成以及局部补全。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2601.17733",
+        "DOI": "https://doi.org/10.1145/3799902.3811197"
+      },
+      "image": "images/flatten.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2601.17733#page=1"
+    },
+    {
+      "id": "acm-3811057",
+      "category": "brep",
+      "title": "DualBrep: A Dual-Field Continuous Representation for B-rep Modelling",
+      "venue": "SIGGRAPH 2026",
+      "year": 2026,
+      "date": "2026-06-30",
+      "summary": "将离散拓扑与连续几何编码进两个连续场，支持在统一表示上学习、生成与恢复具有共享边界的 B-Rep。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2606.31579",
+        "Code": "https://github.com/AutodeskAILab/DualBrep",
+        "DOI": "https://doi.org/10.1145/3799902.3811057"
+      },
+      "image": "images/dual.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2606.31579#page=1"
+    },
+    {
+      "id": "acm-3811174",
+      "category": "image",
+      "title": "Img2CADSeq: Image-to-CAD Generation via Sequence-Based Diffusion",
+      "venue": "SIGGRAPH 2026",
+      "year": 2026,
+      "date": "2026-05-13",
+      "summary": "把 B-Rep 的结构编码为序列，利用多阶段扩散从单张图像预测实体边界，输出可导入 CAD 软件的 STEP 文件。",
+      "status": "论文提供的仓库暂时无法访问",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2605.13293",
+        "DOI": "https://doi.org/10.1145/3799902.3811174"
+      },
+      "image": "images/img2cadseq.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2605.13293#page=1"
+    },
+    {
+      "id": "acm-3811375",
+      "category": "assembly",
+      "title": "Sketch2Arti: Sketch-based Articulation Modeling of CAD Objects",
+      "venue": "SIGGRAPH 2026 · TOG",
+      "year": 2026,
+      "date": "2026-04-28",
+      "summary": "用户在静态 CAD 模型上画出运动意图，系统推断活动部件及关节参数，并补全运动时暴露的内部结构。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2604.25781",
+        "Project": "https://arlo-yang.github.io/Sketch2Arti/",
+        "DOI": "https://doi.org/10.1145/3811375"
+      },
+      "image": "images/sketch2arti.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2604.25781#page=1"
+    },
+    {
+      "id": "acm-3811068",
+      "category": "assembly",
+      "title": "Computational Design of Coordinate-Motion Assemblies",
+      "venue": "SIGGRAPH 2026",
+      "year": 2026,
+      "date": "2026-07-19",
+      "summary": "根据目标外形和联动要求设计零件间的接触几何，使装配体通过接触约束实现指定的协调运动。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3799902.3811068",
+        "Project": "https://s2026.conference-schedule.org/presentation/?id=papers_362&sess=sess128"
+      },
+      "image": "images/coord.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3730908",
+      "category": "brep",
+      "title": "Boolean Operation for CAD Models Using a Hybrid Representation",
+      "venue": "SIGGRAPH 2025 · TOG",
+      "year": 2025,
+      "date": "2025-07-27",
+      "summary": "将 B-Rep 映射到误差可控的三角网格，以保守相交检测定位曲面交线，再处理退化和拓扑问题，得到水密的实体布尔运算结果。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3730908"
+      },
+      "image": "images/bool.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3730824",
+      "category": "assembly",
+      "title": "Learning to Assemble with Alternative Plans",
+      "venue": "SIGGRAPH 2025 · TOG",
+      "year": 2025,
+      "date": "2025-07-27",
+      "summary": "为同一结构学习多种可行装配顺序，利用替代方案保留后续装配选择，减少逐件拼装时陷入死路的情况。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3730824",
+        "Code": "https://github.com/KIKI007/LearningToAssemble"
+      },
+      "image": "images/learn.webp",
+      "llm": false,
+      "figure": "https://kiki007.github.io/assets/pdf/Wang2025Learn2Assemble.pdf#page=1"
+    },
+    {
+      "id": "acm-3702226",
+      "category": "assembly",
+      "title": "PhysFiT: Physical-aware 3D Shape Understanding for Finishing Incomplete Assembly",
+      "venue": "TOG 2025",
+      "year": 2025,
+      "date": "2024-11-13",
+      "summary": "从候选零件中寻找缺失部件，并结合连通性、稳定性和对称性约束，修复不完整的家具装配体。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3702226",
+        "Project": "https://sa2025.conference-schedule.org/presentation/?id=tog_118&sess=sess104"
+      },
+      "image": "images/phys.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3763972",
+      "category": "assembly",
+      "title": "Assembler: Scalable 3D Part Assembly via Anchor Point Diffusion",
+      "venue": "SIGGRAPH Asia 2025",
+      "year": 2025,
+      "date": "2025-06-20",
+      "summary": "在零件上选取锚点，对锚点位置进行扩散去噪，再恢复每个零件的刚体变换，用于大量零件的三维装配。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2506.17074",
+        "Code": "https://github.com/assembler3d/assembler3d",
+        "Project": "https://assembler3d.github.io/",
+        "DOI": "https://doi.org/10.1145/3757377.3763972"
+      },
+      "image": "images/assembler.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2506.17074#page=1"
+    },
+    {
+      "id": "acm-3763881",
+      "category": "assembly",
+      "title": "LegoACE: Autoregressive Construction Engine for Expressive LEGO® Assemblies",
+      "venue": "SIGGRAPH Asia 2025",
+      "year": 2025,
+      "date": "2025-12-14",
+      "summary": "把积木类型、位置与方向编码为搭建序列，训练自回归模型生成结构完整且可继续调整的积木装配体。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3757377.3763881",
+        "Code": "https://github.com/VAST-AI-Research/LegoACE",
+        "Project": "https://xh38.github.io/publication/LegoACE"
+      },
+      "image": "images/lego.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3658236",
+      "category": "alignment",
+      "title": "DiffCAD: Weakly-Supervised Probabilistic CAD Model Retrieval and Alignment from an RGB Image",
+      "venue": "SIGGRAPH 2024 · TOG",
+      "year": 2024,
+      "date": "2023-11-30",
+      "summary": "从单张室内照片中检索对应的 CAD 模型，用条件扩散预测物体尺度和空间对齐关系，保留多个可能的匹配结果。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2311.18610",
+        "Code": "https://github.com/DaoyiG/DiffCAD",
+        "Project": "https://daoyig.github.io/Diff_CAD/",
+        "DOI": "https://doi.org/10.1145/3658236"
+      },
+      "image": "images/diffcad.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2311.18610#page=1"
+    },
+    {
+      "id": "acm-3658171",
+      "category": "reconstruction",
+      "title": "NeurCADRecon: Neural Representation for Reconstructing CAD Surfaces by Enforcing Zero Gaussian Curvature",
+      "venue": "SIGGRAPH 2024 · TOG",
+      "year": 2024,
+      "date": "2024-04-20",
+      "summary": "从点云拟合神经隐式曲面，通过零高斯曲率约束恢复平面、柱面等工程曲面，同时保留零件的尖锐边界。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2404.13420",
+        "Code": "https://github.com/QiujieDong/NeurCADRecon",
+        "DOI": "https://doi.org/10.1145/3658171"
+      },
+      "image": "images/neurcad.webp",
+      "llm": false,
+      "figure": "https://arxiv.org/pdf/2404.13420#page=1"
+    },
+    {
+      "id": "acm-3687608",
+      "category": "abstraction",
+      "title": "DiffCSG: Differentiable CSG via Rasterization",
+      "venue": "SIGGRAPH Asia 2024",
+      "year": 2024,
+      "date": "2024-12-03",
+      "summary": "将构造实体几何的布尔组合纳入可微栅格化流程，根据目标视图反向优化基元参数，使 CSG 程序与观测几何对齐。",
+      "status": "部分源码公开（可微栅格化模块）",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3680528.3687608",
+        "Code": "https://github.com/YYYYYHC/DiffCSGcode",
+        "Project": "https://yyyyyhc.github.io/DiffCSG/"
+      },
+      "image": "images/diffcsg.webp",
+      "llm": false,
+      "figure": "https://www-sop.inria.fr/reves/Basilic/2024/YBPZML24/DiffCSG.pdf#page=1"
+    },
+    {
+      "id": "acm-3842580",
+      "category": "brep",
+      "title": "CSG Sweeps: Feature-aware sweep surfacing of deformable CSGs",
+      "venue": "SIGGRAPH Asia 2026 · TOG",
+      "year": 2026,
+      "date": "2026-11-09",
+      "summary": "计算可变形 CSG 实体沿轨迹运动形成的扫掠面，追踪分片光滑表面之间的交线，保留扫掠体的尖锐特征。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3842580",
+        "Code": "https://github.com/jjxia81/Swept-Volume-CSG"
+      },
+      "image": "images/sweep.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3842167",
+      "category": "image",
+      "title": "CGGT: Curve-Grounded Geometry Transformer for 3D Parametric Curve Reconstruction",
+      "venue": "SIGGRAPH Asia 2026",
+      "year": 2026,
+      "date": "2026-09-13",
+      "summary": "从多张二维图像联合恢复三维参数曲线，利用曲线特征建立跨视图对应，生成可编辑的三维线框。",
+      "status": "暂未核实公开代码",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2609.14521",
+        "Project": "https://zhirui-gao.github.io/cggt/",
+        "DOI": "https://doi.org/10.1145/3829340.3842167"
+      },
+      "image": "images/cggt.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3771546",
+      "category": "brep",
+      "title": "NeuPPS: Neural Piecewise Parametric Surfaces",
+      "venue": "TOG 2026",
+      "year": 2026,
+      "date": "2025-12-19",
+      "summary": "用任意边数的神经参数曲面片拟合复杂形状，在较粗的面片布局上保持相邻面片的连续性。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3771546",
+        "Project": "https://s2026.conference-schedule.org/presentation/?id=paperstog_121&sess=sess125"
+      },
+      "image": "images/neupps.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3811227",
+      "category": "sketch",
+      "title": "NeuralSketch2Surf: Fast Neural Surfacing of Unoriented 3D Sketches",
+      "venue": "SIGGRAPH 2026",
+      "year": 2026,
+      "date": "2026-07-19",
+      "summary": "从没有一致朝向的三维草图曲线中推断连续表面，使用户可以在交互绘制过程中预览曲面。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3799902.3811227",
+        "Code": "https://github.com/Hongsheng-Y/NeuralSketch2Surf"
+      },
+      "image": "images/nss.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3763900",
+      "category": "sketch",
+      "title": "Variational Neural Surfacing of 3D Sketches",
+      "venue": "SIGGRAPH Asia 2025",
+      "year": 2025,
+      "date": "2025-12-14",
+      "summary": "将三维草图的几何约束与曲面平滑目标写入变分优化，通过神经隐式表示补出笔画之间的曲面。",
+      "status": "源码公开",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3757377.3763900",
+        "Code": "https://github.com/zytadam/Variational-Neural-Surfacing-of-3D-Sketches",
+        "Project": "https://zytadam.github.io/publications/vns/"
+      },
+      "image": "images/vns.webp",
+      "llm": false
+    },
+    {
+      "id": "acm-3730704",
+      "category": "abstraction",
+      "title": "Unsupervised Decomposition of 3D Shapes into Expressive and Editable Extruded Profile Primitives",
+      "venue": "SIGGRAPH 2025",
+      "year": 2025,
+      "date": "2025-07-27",
+      "summary": "3D2EP 用二维轮廓沿三维曲线扫掠形成可编辑的基元，在没有分解标注时学习把复杂形状拆成少量轮廓和路径。",
+      "status": "未找到公开实现",
+      "links": {
+        "Paper": "https://doi.org/10.1145/3721238.3730704",
+        "Project": "https://s2025schedule.siggraph.org/index.html%3Fpost_type%3Dpage%26p%3D14%26id%3Dpapers_817%26sess%3Dsess126.html"
+      },
+      "image": "images/xtr.webp",
+      "llm": false,
+      "topic": "3D2EP 挤出轮廓"
     }
   ]
 };
